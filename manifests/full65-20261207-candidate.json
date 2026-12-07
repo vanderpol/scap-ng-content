@@ -9,15 +9,15 @@
       "benchmark_version": {
         "value": "003.006.002"
       },
-      "package_digest": "8807ec6aca21e93a318988dd4ee85c3e77746e9dbd3826f54f47aaa2f959168e",
+      "package_digest": "1e1d8cfea07b296b15372683486776c8f5c2cd802c853fba05df89adbb19e340",
       "package_member_count": 94,
-      "scapng_archive_bytes": 112032,
-      "scapng_archive_sha256": "d0eae28079502cae7c870a77e2e184d3dcf0378991acb36635dc46a61a834eb1",
+      "scapng_archive_bytes": 114834,
+      "scapng_archive_sha256": "c74159a264094133800a9b6ab37e95bc1f92a1f39be8daae250d460501d8b2a6",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Active_Directory_Domain_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV2-xccdf.xml",
       "source_directory": "01-U_Active_Directory_Domain_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV2-signed",
       "source_xml_sha256": "3588013c09033a9d679b839c0bb03f42deee323ae2e675cee94e614f5bc53ded",
       "source_zip_sha256": "94740b7929dd868043ab1b476c3b568712fc26d045a4d450359cea90effbfa1c",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 22,
@@ -28,15 +28,15 @@
       "benchmark_version": {
         "value": "003.002.002"
       },
-      "package_digest": "af14acdd060a24109723d2b13ed445cb1c8076c895d830674091cc595b694b3a",
+      "package_digest": "da850256592652d649dbd2ba186084733a8bca2038a1ff6e2c9394ec11b029d0",
       "package_member_count": 22,
-      "scapng_archive_bytes": 27549,
-      "scapng_archive_sha256": "e573fee9cd51464fb10cd91f49f953819cae6c3565537e90389a7119747cc24c",
+      "scapng_archive_bytes": 30470,
+      "scapng_archive_sha256": "9c3314dde38e7614e145f979d439531744cbd480926ba0553e07ffc1c20a3179",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Active_Directory_Forest_V3R2_STIG_SCAP_1-4_Benchmark-enhancedV2-xccdf.xml",
       "source_directory": "02-U_Active_Directory_Forest_V3R2_STIG_SCAP_1-4_Benchmark-enhancedV2-signed",
       "source_xml_sha256": "c160c2ecfbdd775f054d4143c8148bd941895734520c2713a11c817c1dde8c32",
       "source_zip_sha256": "0d7ac019b7133db86f30b83e4922ecfb8f07e364c09d789c3bbd7262bb57fda0",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 71,
@@ -47,15 +47,15 @@
       "benchmark_version": {
         "value": "002.002.002"
       },
-      "package_digest": "1ada36f3bec63ca05f76213557be759d238945bac314bfb4ad720f33ed8c8315",
+      "package_digest": "8954efe7c4d398f2e8b1e2fc3862cae2338a2daa0bb8509bd5dd857022a5b3a8",
       "package_member_count": 71,
-      "scapng_archive_bytes": 80778,
-      "scapng_archive_sha256": "1170a24695bee55e3c18537cce4906916b27fcf95fdcf74f82987b5691a2ac46",
+      "scapng_archive_bytes": 83546,
+      "scapng_archive_sha256": "9344772b22fb2db0c8a727fe063a3b6118e0e5b1cd5b058c3a27fd75001357df",
       "source_component": "scap_mil.disa.stig_comp_U_Adobe_Acrobat_Pro_DC_Continuous_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV2-xccdf.xml",
       "source_directory": "03-U_Adobe_Acrobat_Pro_DC_Continuous_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV2-signed",
       "source_xml_sha256": "95884a249eefdffe1d7d964a1ca22788bb45404e18d936bdd97063b93b511a10",
       "source_zip_sha256": "01bdb16fcfee60d27f475cedbf25263919df52cb78aa58bb2242b259d409694b",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 80,
@@ -66,15 +66,15 @@
       "benchmark_version": {
         "value": "002.005.012"
       },
-      "package_digest": "d49ba7f4e4659155b6581b0640f8f39d6ba139f7382b6ab9d83f6e2864bfb539",
+      "package_digest": "59a5e08071325a6825622823e5e03ee202e33d53998ab5e28536fc0027bac82d",
       "package_member_count": 80,
-      "scapng_archive_bytes": 87883,
-      "scapng_archive_sha256": "d51bffaa632ffdc9b7255a7e35bf95f3209a18a5319d555b37a2e31a36c3c5c9",
+      "scapng_archive_bytes": 90616,
+      "scapng_archive_sha256": "b12e1c5caeff4663f825f10cdd74a1aed5c2b9811a088bfc03314b9a52db811a",
       "source_component": "scap_mil.disa.stig_comp_U_Adobe_Acrobat_Reader_DC_Continuous_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV12-xccdf.xml",
       "source_directory": "04-U_Adobe_Acrobat_Reader_DC_Continuous_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV12-signed",
       "source_xml_sha256": "1b93a6905d491498ec80b07e363c83960cfd46fed493b147000460dc970f61bb",
       "source_zip_sha256": "e1611d05432ed262238755cfee8fad770c4a76e064c915a10272c79448d5eb21",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 546,
@@ -85,15 +85,15 @@
       "benchmark_version": {
         "value": "001.002.001"
       },
-      "package_digest": "fad61fd87a627111d11c0efe550cc0b5e73b77c78dca651d7e61d1666441f66a",
+      "package_digest": "82d2dafbb2bb6752e3ca524d23650e02ca8502f1bf09b0644f56aa62b4f2a9b8",
       "package_member_count": 546,
-      "scapng_archive_bytes": 626743,
-      "scapng_archive_sha256": "1ba89cfea82f6882ebff66a390177e9da14f6bc8c26ea311679697ffe1e0beca",
+      "scapng_archive_bytes": 626872,
+      "scapng_archive_sha256": "f575838377e8262798c3a63627228e8d064e1e79c35118a8e868341d63e7a809",
       "source_component": "scap_mil.disa.stig_comp_U_Amazon_Linux_2023_V1R2_STIG_SCAP_1-4_Benchmark-enhancedV1-xccdf.xml",
       "source_directory": "05-U_Amazon_Linux_2023_V1R2_STIG_SCAP_1-4_Benchmark-enhancedV1-signed",
       "source_xml_sha256": "e9f55825df36aae94bc891e292a5d3186d54ce847a1f42a2c6973aa1c6e4f2d3",
       "source_zip_sha256": "88cc35f98c9ff96c567110c284c06e6adfc556fd59967019bdec6fd1cc5a204f",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 115,
@@ -104,15 +104,15 @@
       "benchmark_version": {
         "value": "001.001.002"
       },
-      "package_digest": "5a839d7b8841dc5a182b02a495a5588b707a535deed111850d5d6eea88dbadff",
+      "package_digest": "d6dd60462e13c9d6293eaab9525fb8aa7613f855ef86a33c6b1ebd9b8d0f871f",
       "package_member_count": 115,
-      "scapng_archive_bytes": 160702,
-      "scapng_archive_sha256": "ad21f652a8c8b8fc5959984fe6c9956cc3ac6a33ba68c5905c835aa69c07f5dc",
+      "scapng_archive_bytes": 162885,
+      "scapng_archive_sha256": "36d44d5b7118a951f57d01cb206dbbf45a7b57d57c49dc31c2765f23adb0c843",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Apache_Server_2-4_UNIX_Server_V3R2_STIG_SCAP_1-4_Benchmark-enhancedV2-xccdf.xml",
       "source_directory": "06-U_Apache_Server_2-4_UNIX_Server_V3R2_STIG_SCAP_1-4_Benchmark-enhancedV2-signed",
       "source_xml_sha256": "14f9e57f012d2d5538ada2eddc83704aac7571bc150a871ae6c69d8bcfb9943f",
       "source_zip_sha256": "8894123788ba415373625eaecdbbd834f190668697803c3319393c11889f1b80",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 41,
@@ -123,15 +123,15 @@
       "benchmark_version": {
         "value": "001.001.002"
       },
-      "package_digest": "671979c8a83ecae9d9042b5e84d19ab221f836fb7b264f001cbfe8398ce84cc8",
+      "package_digest": "7e85656c834f60d40aaa2f83371e470a38a4308884dc4f97ef08465b6016e7e3",
       "package_member_count": 41,
-      "scapng_archive_bytes": 56818,
-      "scapng_archive_sha256": "2b76b5dfc0ba33327e9ba1738dba5a99ca789409452256a0b54e38f492b924e2",
+      "scapng_archive_bytes": 59549,
+      "scapng_archive_sha256": "0859b88afed9efa49a4075f0e6223a8e44c43aad2a65a2550f2c276cd0875270",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Apache_Server_2-4_UNIX_Site_V2R6_STIG_SCAP_1-4_Benchmark-enhancedV2-xccdf.xml",
       "source_directory": "07-U_Apache_Server_2-4_UNIX_Site_V2R6_STIG_SCAP_1-4_Benchmark-enhancedV2-signed",
       "source_xml_sha256": "5282790a4d9c9c9acb375440b41ff048cc871e3c7aaa64fc37235dd7bcf5a26a",
       "source_zip_sha256": "9c93cbe5d8283bb8ab3ceb2221ef63cd6be16352e2bcf94939a1b2b576afb88c",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 124,
@@ -142,15 +142,15 @@
       "benchmark_version": {
         "value": "001.001.002"
       },
-      "package_digest": "a1402a4d2cbb920863cf1b92ab31953dbbd883c79780dce1e9dd5c5846f14da1",
+      "package_digest": "3e19f8fe97e9c7fdf4d6243228715f849030f8ee1d29a519e6ffffb322003b02",
       "package_member_count": 124,
-      "scapng_archive_bytes": 164152,
-      "scapng_archive_sha256": "ec05a7a30a687bd33dff82e4fb26e55063df01dda74d2c9f7ce78d916a3c52fd",
+      "scapng_archive_bytes": 166376,
+      "scapng_archive_sha256": "7c0d65ebc84aa942cb14ed1e82ba445fd6953b47c7fb814abe1a07a64bc0198d",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Apache_Server_2-4_Windows_Server_V3R3_STIG_SCAP_1-4_Benchmark-enhancedV2-xccdf.xml",
       "source_directory": "08-U_Apache_Server_2-4_Windows_Server_V3R3_STIG_SCAP_1-4_Benchmark-enhancedV2-signed",
       "source_xml_sha256": "7507652ce35c6a7df67ed4cc3bef9e176e69171e2041d8087f6349610eb4a905",
       "source_zip_sha256": "d83045885c4e7eebe197d11b02f898ec41ecfac8da7949bc9a5b7538c8220408",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 40,
@@ -161,15 +161,15 @@
       "benchmark_version": {
         "value": "001.001.002"
       },
-      "package_digest": "93b11799170bf7199001f5bc5fa2ba29ffa54ca1841b2f02169cb31f9ded955a",
+      "package_digest": "41f11aa8671829a09fa6d6ad71d157bb4c17b67f03cf3f1de12c88d9106433c3",
       "package_member_count": 40,
-      "scapng_archive_bytes": 50799,
-      "scapng_archive_sha256": "12a9f6e429f9a2788a452e049ecd51f80775e2cf627b749644a5f7cd51bad5cf",
+      "scapng_archive_bytes": 53602,
+      "scapng_archive_sha256": "1af3de86357331a55febd2acaf83b67aa7bbe503376eb52dc73f83c4d71857b5",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Apache_Server_2-4_Windows_Site_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV2-xccdf.xml",
       "source_directory": "09-U_Apache_Server_2-4_Windows_Site_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV2-signed",
       "source_xml_sha256": "86ce16dd267225d103a8379a0c92c1c1b86424986e5d492587b33f00ee57f3e4",
       "source_zip_sha256": "9efd70c07316fce84255d1b092a4824b7cd4d47961598511f480783c3020f2ed",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 161,
@@ -180,15 +180,15 @@
       "benchmark_version": {
         "value": "001.001.001.001"
       },
-      "package_digest": "d3ba94ba658fc98940dce3585badc704d882c631dd8c4f170279f7a3d006d36b",
+      "package_digest": "3da35e854a26e863a90da31d8c76d1c3941761998d562562d10db61eb59defff",
       "package_member_count": 161,
-      "scapng_archive_bytes": 190150,
-      "scapng_archive_sha256": "a553df0e5ea7b0229815bc02ad64fe638abbee4121b8f73da99ff23a124766d2",
+      "scapng_archive_bytes": 192717,
+      "scapng_archive_sha256": "0811984f0518a0d41d14aae77ea6cc1461a2a0327fdb08304c9e7e16ea967bff",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Apache_Tomcat_Application_Server_9_V3R4_STIG_SCAP_1-4_Benchmark-enhancedV1-xccdf.xml",
       "source_directory": "10-U_Apache_Tomcat_Application_Server_9_V3R4_STIG_SCAP_1-4_Benchmark-enhancedV1-signed",
       "source_xml_sha256": "e6cac1a8c9cfa7d534b56f7071bd9f707756d31f0f74ea8509c54e08e90dd511",
       "source_zip_sha256": "ac4160a0f0f9541507836ba44272ba479fe6f1f8e8da3aff9793700ee482288d",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 330,
@@ -199,15 +199,15 @@
       "benchmark_version": {
         "value": "001.005.007"
       },
-      "package_digest": "bfa9a5af66f6cb10f9bbbcf4c1defebef25034a9ff65a46dc2ef2c44fb78a702",
+      "package_digest": "513200f5708860291b8822878675ad435900b425d57db1d4f70f4c4c3b653704",
       "package_member_count": 330,
-      "scapng_archive_bytes": 377690,
-      "scapng_archive_sha256": "2bc1e39b6d734276d0ebb325af0b130e7d189bcdf66e04979d9c62b8745377b0",
+      "scapng_archive_bytes": 379861,
+      "scapng_archive_sha256": "baba54dbdf0e9d7735d6e8d4f38da1022d54ea4dc0f7bde82da2184da9d8300c",
       "source_component": "scap_gov.nist.mscp.content_comp_U_Apple_macOS_13_V1R5_STIG_SCAP_1-4_Benchmark-enhancedV7-xccdf.xml",
       "source_directory": "11-U_Apple_macOS_13_V1R5_STIG_SCAP_1-4_Benchmark-enhancedV7-signed",
       "source_xml_sha256": "87dfe2fe8040f7a25ac85c9c3da8183fc8499995fb87ec6b9931139ef3517956",
       "source_zip_sha256": "0fbdff446bba6b8e0efc320d599b1a38c02bc018f99f0127fc258bde583249de",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 466,
@@ -218,15 +218,15 @@
       "benchmark_version": {
         "value": "002.003.007"
       },
-      "package_digest": "4ea0123b68c24dd3cf59fa63f20f24725a5ae49cafba1b630d01b44a9dbc925a",
+      "package_digest": "65c8a2da83c0012f0d985d9c84600485021c8b536931c0389482f1d90e2f0183",
       "package_member_count": 466,
-      "scapng_archive_bytes": 507500,
-      "scapng_archive_sha256": "91937a92aa18a940fb622abea7ee27274e0bba51d51758fa88fbee538e3bfd2c",
+      "scapng_archive_bytes": 509253,
+      "scapng_archive_sha256": "36fef3c842bd80518f1c5579aba8bb78c5a12351ed95c7ea01713a11e0414d20",
       "source_component": "scap_gov.nist.mscp.content_comp_U_Apple_macOS_14_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV7-xccdf.xml",
       "source_directory": "12-U_Apple_macOS_14_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV7-signed",
       "source_xml_sha256": "dd04c41d6f85e43a5819e88d22cb661ac389e1ddc0d932e9f9195635270558e2",
       "source_zip_sha256": "5f3cd35984615828ce36b94ac2a2d7c81d49fb656c03b4b7ce522c71435a1efe",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 479,
@@ -237,15 +237,15 @@
       "benchmark_version": {
         "value": "001.004.008"
       },
-      "package_digest": "531406b722ac506042b32d1ef4d999ddcfccac0344bf731f32cbd498dccf5200",
+      "package_digest": "acd62361a495e4cfbff5ea521d1522dfc58dd0f65d45d9b12befe45e29e7519e",
       "package_member_count": 479,
-      "scapng_archive_bytes": 524392,
-      "scapng_archive_sha256": "5e86e6b1387ec0b206d8a50fbb350e4e29097a32c082231985a4573b8d03fcfa",
+      "scapng_archive_bytes": 526182,
+      "scapng_archive_sha256": "51fe7280277eaa3bc5bab4cd23ccb7b5a0e686025c6ea5b8eec5790c931f857f",
       "source_component": "scap_gov.nist.mscp.content_comp_U_Apple_macOS_15_V1R4_STIG_SCAP_1-4_Benchmark-enhancedV8-xccdf.xml",
       "source_directory": "13-U_Apple_macOS_15_V1R4_STIG_SCAP_1-4_Benchmark-enhancedV8-signed",
       "source_xml_sha256": "7b98afa4079c39e0e94b8e6685e72e3643b5cbc7b02a5f6088f9f401ab6bbcd5",
       "source_zip_sha256": "da8ff53600d31adf8917b49a3bf3a7b4eb6188edde6d21fbdcf7b54eed9d3c19",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 479,
@@ -256,15 +256,15 @@
       "benchmark_version": {
         "value": "001.004.005"
       },
-      "package_digest": "ecf7085ec192473b1f877399eb414fdb51840a0f94b56de6544c725854265106",
+      "package_digest": "99d813ad1e52ec237128a0980e7c53a7ba44eafa66d7978a17a939a291098a0f",
       "package_member_count": 479,
-      "scapng_archive_bytes": 526392,
-      "scapng_archive_sha256": "c2d1d4009c16b4b3da00f461e94cbdb802159e7d08675259988c14e25aa24a8a",
+      "scapng_archive_bytes": 528190,
+      "scapng_archive_sha256": "d056d33f4e457ba8982c27a3d86cca7040fd84d473f68e6c363be51ebcc3f312",
       "source_component": "scap_gov.nist.mscp.content_comp_U_Apple_macOS_26_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV5-xccdf.xml",
       "source_directory": "14-U_Apple_macOS_26_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV5-signed",
       "source_xml_sha256": "63b4b32a698a408bcc209e513c6ee94c109367d98e30252ef075638d8e31d056",
       "source_zip_sha256": "f4ad086a9d017dda38fdaf76590c4f4081d3927f54cd0c8a0953e85541561955",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 481,
@@ -275,15 +275,15 @@
       "benchmark_version": {
         "value": "002.012.016"
       },
-      "package_digest": "6ac5fc191275f059aeb61716557b96fb5aaf37f9546ebca93ce03707022dcef0",
+      "package_digest": "6b7474a26a4a1ef6c746823c03ee8a39aec822447ba7ed774c3f1b66f28efa8a",
       "package_member_count": 481,
-      "scapng_archive_bytes": 575583,
-      "scapng_archive_sha256": "3d2338f0e66358741e80b5f985fe12aab5eab1b9ff7695547a966315fd9f8654",
+      "scapng_archive_bytes": 576013,
+      "scapng_archive_sha256": "e0a4eaecd84ed9c478d885507b7ad466b390848f050d72ed01d9142c01c846ec",
       "source_component": "scap_mil.disa.stig_comp_U_CAN_Ubuntu_18-04_V2R12_STIG_SCAP_1-4_Benchmark-enhancedV16-xccdf.xml",
       "source_directory": "15-U_CAN_Ubuntu_18-04_LTS_V2R12_STIG_SCAP_1-4_Benchmark-enhancedV16-signed",
       "source_xml_sha256": "a264f3e5d8e551cb8b36a560a8887d901ed8b6971c6b0d7aa3e960171572fd93",
       "source_zip_sha256": "1a9f72cf7a050359f0bc4ea73a12d5a9c5675c93fa594c8305a1e238cf3bbd49",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 491,
@@ -294,15 +294,15 @@
       "benchmark_version": {
         "value": "002.005.018"
       },
-      "package_digest": "47c89cb72a36c4da8cbbe7937ece97058e089440b372ccd48183ee92c201681c",
+      "package_digest": "6d2f61e38396006df928a00b374c7b351610f7086c77534858cc77ad18f580be",
       "package_member_count": 491,
-      "scapng_archive_bytes": 584343,
-      "scapng_archive_sha256": "3a348e769beaca920cf62b36e901c74e3fc885bd7e1d769513966171f3730fff",
+      "scapng_archive_bytes": 584823,
+      "scapng_archive_sha256": "c567ce035ea70e5129d495f7f2d799dbb5059bd77e855b4522914cd4a30c8add",
       "source_component": "scap_mil.disa.stig_comp_U_CAN_Ubuntu_20-04_LTS_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV18-xccdf.xml",
       "source_directory": "16-U_CAN_Ubuntu_20-04_LTS_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV18-signed",
       "source_xml_sha256": "5b7b8be8afefd599d083a2b4fe6fbbb339e120c424bac4adf008b2a48c612eb3",
       "source_zip_sha256": "85cc4348a0bd85becf757f50e6f0d3ef67169c87e26f12f045c94914d7099ef5",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 559,
@@ -313,15 +313,15 @@
       "benchmark_version": {
         "value": "002.007.010"
       },
-      "package_digest": "f26d5906f70db73c31e70ea80e33eea9efda62bff991fdcda75ae0a65420aea8",
+      "package_digest": "45a34ed254b5c2c2e78da6aa80ca86168e0c9cdb60c556032cf03a7f71fa6b98",
       "package_member_count": 559,
-      "scapng_archive_bytes": 660905,
-      "scapng_archive_sha256": "a13c4ff71626afd9e20d40dba1854c8ded7798a4e7c39e90277b0f506ccd8fd8",
+      "scapng_archive_bytes": 660812,
+      "scapng_archive_sha256": "1aef801d0c25bb3db54622dbaa9a9fe5928761216dcb6c7a78341c7300976f78",
       "source_component": "scap_mil.disa.stig_comp_U_CAN_Ubuntu_22-04_LTS_V2R7_STIG_SCAP_1-4_Benchmark-enhancedV10-xccdf.xml",
       "source_directory": "17-U_CAN_Ubuntu_22-04_LTS_V2R7_STIG_SCAP_1-4_Benchmark-enhancedV10-signed",
       "source_xml_sha256": "e790cc6eaf3a40f9a5cd627518420ec0f2c4a7091682a6e86e715c04338dad0c",
       "source_zip_sha256": "dbbc87ffe6d0c84688993d96cd7007e76bf83b9206508109b586ccc5bf88b6b2",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 574,
@@ -332,15 +332,15 @@
       "benchmark_version": {
         "value": "001.005.007"
       },
-      "package_digest": "afe4b9cb18e947ebaa1e5b93a33e3030ce59056de42db255a4f3af77b225f49b",
+      "package_digest": "2bd94851cb4026f09b8ac37d428579fef586d1f2d36fe44f2b0e58d8bb042423",
       "package_member_count": 574,
-      "scapng_archive_bytes": 680699,
-      "scapng_archive_sha256": "3743763d62a3e72779814c647e828884fa1e88b9d11f599ea36a8e2631a0fa44",
+      "scapng_archive_bytes": 680579,
+      "scapng_archive_sha256": "948324eacbd89494b7c10fc7e8d00f12673cdabaf415beb3fb41dee64584a58b",
       "source_component": "scap_mil.disa.stig_comp_U_CAN_Ubuntu_24-04_LTS_V1R5_STIG_SCAP_1-4_Benchmark-enhancedV7-xccdf.xml",
       "source_directory": "18-U_CAN_Ubuntu_24-04_LTS_V1R5_STIG_SCAP_1-4_Benchmark-enhancedV7-signed",
       "source_xml_sha256": "eac6f7a6a1e80c52d02c508d939eb09aa09b7fe6eaeb060b8aa21e095719c940",
       "source_zip_sha256": "40229cd7a41e6ff4a8cfb675523f767292d1460edbc68fe9ba5258c530c8b4a7",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 121,
@@ -351,15 +351,15 @@
       "benchmark_version": {
         "value": "003.005.018"
       },
-      "package_digest": "5c85bc8b9030e20057ae464026639cd85ca2d13215863e814587030bed8e5346",
+      "package_digest": "aa5e161ca6216964d35e22725a9d8fa8642eaa79e34f58217af0aad6ecd89b43",
       "package_member_count": 121,
-      "scapng_archive_bytes": 141198,
-      "scapng_archive_sha256": "f79a595bd1d6250a9490ff7e50b06ebe2aa658d8e76439e672bc22920cd40ca8",
+      "scapng_archive_bytes": 143790,
+      "scapng_archive_sha256": "ca5770895ecfe423aaf440ad4ca17e334b558a6d7ea8810baf0bbf71450e4213",
       "source_component": "scap_mil.disa.stig_comp_U_Cisco_IOS-XE_Router_NDM_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-xccdf.xml",
       "source_directory": "19-U_Cisco_IOS-XE_Router_NDM_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-signed",
       "source_xml_sha256": "dbad4f80a7cf2318f25372ec0b14578f3874f8ce4dbe80195c2952cf4db68c16",
       "source_zip_sha256": "82e2d4bf65abc53bb6da01874944c555efae51dbc98d80e6e42423d1025e7efa",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 203,
@@ -370,15 +370,15 @@
       "benchmark_version": {
         "value": "003.005.018"
       },
-      "package_digest": "e1f6e50b9fc3c007c0a006ff4b70388e250c91efa7a10a73941e4d81b63a46b2",
+      "package_digest": "25f7197f10a7f63a820cbc6135008e48189df0b89fc1797838767fa8510eb811",
       "package_member_count": 203,
-      "scapng_archive_bytes": 258560,
-      "scapng_archive_sha256": "a4ab6dffc53d4360ec71794eb51306709c59c4dc90c7db14a2fa9877d73b522d",
+      "scapng_archive_bytes": 260682,
+      "scapng_archive_sha256": "b6cef814c5cae76e7156ec866adc16a9113f33e00956c18366d622cbfd909c18",
       "source_component": "scap_mil.disa.stig_comp_U_Cisco_IOS-XE_Router_RTR_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-xccdf.xml",
       "source_directory": "20-U_Cisco_IOS-XE_Router_RTR_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-signed",
       "source_xml_sha256": "6da146b7ba704025c32caeb97b4f402e88584c107c6aaffdcf80be4f97aaeca2",
       "source_zip_sha256": "e2a2e23823d0610ca91c5ba2d73a952a4dbbb1afab7daf5874f6e416df50a095",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 121,
@@ -389,15 +389,15 @@
       "benchmark_version": {
         "value": "003.005.006"
       },
-      "package_digest": "d606882b4eb1ca510065a58b32e26785d23bd3f9eba638fd01eb25c7555ecba3",
+      "package_digest": "58a215ddfbdeb47af831aa80b99da3f757fbebda8af60f4a014d01c97374df53",
       "package_member_count": 121,
-      "scapng_archive_bytes": 141651,
-      "scapng_archive_sha256": "473263d5e3dd1ba70dea1aeeff64c6678a2f0e26ec0c4b7fd2c299149eaf66d0",
+      "scapng_archive_bytes": 144330,
+      "scapng_archive_sha256": "78e5809e9460ed6e8299108bf6cef90703b8feb9bcd50b742ebf63c64a60633b",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Cisco_IOS-XE-Switch_NDM_V3R4_STIG_SCAP_1-4_Benchmark-enhancedV6-xccdf.xml",
       "source_directory": "21-U_Cisco_IOS-XE_Switch_NDM_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV6-signed",
       "source_xml_sha256": "ce0d7761db9f35e0af142c691b0c3e3281c13383f77c0a660e0025c4eff18498",
       "source_zip_sha256": "0bd07f9acdf6cae7e6b2f0549c7bf42ce368114953b18f37f460fa66563aa600",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 99,
@@ -408,15 +408,15 @@
       "benchmark_version": {
         "value": "003.006.006"
       },
-      "package_digest": "b293a5f1788715f4c22c3c9468e24f2d0092c9b273a29f3489e2dc8d84d2aa0a",
+      "package_digest": "3db49dbbbfe0d20ab5ba017831d6f071f369781cbfa24986b12b1e651647c953",
       "package_member_count": 99,
-      "scapng_archive_bytes": 119254,
-      "scapng_archive_sha256": "f0b50f6a8abfddb3c7aac9eb7fd9578df99324ad6c15680de6be0367fe7108e0",
+      "scapng_archive_bytes": 121971,
+      "scapng_archive_sha256": "51f7423a0da5f4c641d7891b88341f8eaaa3f85f0d187c4f396cadfeb9fbb4ee",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Cisco_IOS_Router_NDM_STIG_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV6-xccdf.xml",
       "source_directory": "22-U_Cisco_IOS_Router_NDM_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV6-signed",
       "source_xml_sha256": "1a644672582f78e7daa24dd5ddaa9c56c7824d97472ad5789ce7bba1d4bd0752",
       "source_zip_sha256": "cc90109437f9e26ab5ec6cbd43b6e83b1c60717b4da02ce0d5580a07bcdb147d",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 99,
@@ -427,15 +427,15 @@
       "benchmark_version": {
         "value": "003.006.006"
       },
-      "package_digest": "3ae621eb67c7982202992a11d4a74996041707846b54e508bb4d85d3ab2cb4c2",
+      "package_digest": "ad73e1cbdeb6dec9420b511bab60aa506eebfad3e4443d0a2ce273074285053c",
       "package_member_count": 99,
-      "scapng_archive_bytes": 119728,
-      "scapng_archive_sha256": "33cbe7a790d144c2df437e6ccebea3ae8c93fc48afb9ee0e500448579ea3d138",
+      "scapng_archive_bytes": 122432,
+      "scapng_archive_sha256": "6ff2a4e05749d71f499b7764bec373fab4df201939f3ebd27f8b74ed7d36f317",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_Cisco_IOS_Switch_NDM_STIG_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV6-xccdf.xml",
       "source_directory": "23-U_Cisco_IOS_Switch_NDM_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV6-signed",
       "source_xml_sha256": "a033ba4dfdcfe544f7eb1c0d413dcf221eefbb16e2ac5bf2fd0305c133e07c42",
       "source_zip_sha256": "1d33596c80208a4b3d77004397b209b5038badfefe97e5e5d27ec536b1211b70",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 89,
@@ -446,15 +446,15 @@
       "benchmark_version": {
         "value": "001.001.001.001"
       },
-      "package_digest": "c7268f9d3f5d80a3d1d546b1919f56ceba5b48377df49659f69f718c78dededd",
+      "package_digest": "238aa5c1a7a5209d09e210fdd886c9b17a2478b20eea0f22f6efa53f33d9afd2",
       "package_member_count": 89,
-      "scapng_archive_bytes": 119537,
-      "scapng_archive_sha256": "3a00b1e6328ece174f05de2667e1c8ebc2a05a90e43a562352cbbc327760a00e",
+      "scapng_archive_bytes": 122074,
+      "scapng_archive_sha256": "40784b864927e30a58ac34d5e8c0046293d6387f6c97d3a3fb9c7668c0f13458",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_F5_NGINX_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV1-xccdf.xml",
       "source_directory": "24-U_F5_NGINX_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV1-signed",
       "source_xml_sha256": "d7ce5464b4eeeb476fd2a4d57afe6c62751820934c87ee0aba30e14ba50dffcc",
       "source_zip_sha256": "1e8e828b22f0c73673cbac1900dd56fd68537baf0dd2afd0a2379df9a2b0664f",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 139,
@@ -465,15 +465,15 @@
       "benchmark_version": {
         "value": "002.011.016"
       },
-      "package_digest": "f2d8c0166d3573b6bea6be23a9bd03fcc874fba30b50839b462f36b7188c6712",
+      "package_digest": "9c0c566866a08062c20f8889d09846e70362ad200f84d28c75f26774b9164a8f",
       "package_member_count": 139,
-      "scapng_archive_bytes": 148043,
-      "scapng_archive_sha256": "75a0a209ef4cdd5ceb0386ef4e3e415885061e8bd53b1cdc977c38ca427afeb8",
+      "scapng_archive_bytes": 150687,
+      "scapng_archive_sha256": "8b60a3d5b6178a38530e072e5087571a3b61b15939f09b29c46f4749217c97af",
       "source_component": "scap_mil.disa.stig_comp_U_Google_Chrome_V2R11_STIG_SCAP_1-4_Benchmark-enhancedV16-xccdf.xml",
       "source_directory": "25-U_Google_Chrome_V2R11_STIG_SCAP_1-4_Benchmark-enhancedV16-signed",
       "source_xml_sha256": "7e5c6a45f42c5c156e6f0ed443e7351c48c0c56f52dd0c7c88cad72c00f59225",
       "source_zip_sha256": "78e58d9ce76f458e8c436de80cb2b30e15ebce35d1527bf6e38aca5069e6bfd1",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 249,
@@ -484,15 +484,15 @@
       "benchmark_version": {
         "value": "002.005.008"
       },
-      "package_digest": "f41ff4c4550d93fe79e3a65b7ed6fefee8973c4d076fb1837dd9f5ccf5fbbee5",
+      "package_digest": "14148f7ad71c64dc22a55eb5868d66f43d6b2592535d5235141525e27cfb5c55",
       "package_member_count": 249,
-      "scapng_archive_bytes": 278733,
-      "scapng_archive_sha256": "cc5cf3ee9e7b23d2e5911b15c02cd843dd9d3e603632c060be35d2c9b5e6037b",
+      "scapng_archive_bytes": 280638,
+      "scapng_archive_sha256": "65d18ba4a940f76c6abb48190c23432de67893f8cf0858a3b821c6ec99f9d36e",
       "source_component": "scap_mil.disa.stig_comp_U_Kubernetes_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV8-xccdf.xml",
       "source_directory": "26-U_Kubernetes_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV8-signed",
       "source_xml_sha256": "d2a04fb29901baa8df236bd9e350cf71f2c922183a5a210b60c418e824113e3c",
       "source_zip_sha256": "3772f25da835952e83bdd3b230dbf2d73b42e9849e129982ce1efe6497e71ae0",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 99,
@@ -503,15 +503,15 @@
       "benchmark_version": {
         "value": "006.007.012"
       },
-      "package_digest": "d83fc4dd76f2e23db269c2cb4584e2276fc1828166f4e158ba8fff80db11ba72",
+      "package_digest": "6ab61549367b98f393ce03e3b49a01603a8cb705379887d08f0a7b9c2efeab70",
       "package_member_count": 99,
-      "scapng_archive_bytes": 117971,
-      "scapng_archive_sha256": "876e849990dc7de174e77c522c0b55a9373b3cec097f8ab6716152c29775eb0d",
+      "scapng_archive_bytes": 120150,
+      "scapng_archive_sha256": "218d64c21c5fd98f3f9e458f2d626b5eeb8a4f5018b8ba5cdef83b41674e75ac",
       "source_component": "scap_mil.disa.stig_comp_U_MOZ_Firefox_Linux_V6R7_STIG_SCAP_1-4_Benchmark-enhancedV12-xccdf.xml",
       "source_directory": "27-U_MOZ_Firefox_Linux_V6R7_STIG_SCAP_1-4_Benchmark-enhancedV12-signed",
       "source_xml_sha256": "7dfdb6daddd3ec3021ee842c42fe2f89d9ce262b883c14926ab0e53fddd2c260",
       "source_zip_sha256": "c8afb0321ec0db0c831ddbc617ae734b2af3369d914d5034a4595e1d4be9f3b7",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 98,
@@ -522,15 +522,15 @@
       "benchmark_version": {
         "value": "006.008.013"
       },
-      "package_digest": "74084d6442746b8ecb06a5b5ed431a4da150d2ff1af49d292b62f34fc547403b",
+      "package_digest": "101639122b95cb5ba265e51e990bcd844bcab9df4c35863e8eb6ca623eedfbd3",
       "package_member_count": 98,
-      "scapng_archive_bytes": 103684,
-      "scapng_archive_sha256": "6705d5bc38a3adda5c9ab5069b7021f1e1399316ef561b6216bbbc83152fbdcb",
+      "scapng_archive_bytes": 106334,
+      "scapng_archive_sha256": "0c25ef702ab67525bb0d3967f322d1432c84b553e8639edff617f4c656b6207d",
       "source_component": "scap_mil.disa.stig_comp_U_MOZ_Firefox_Windows_V6R8_STIG_SCAP_1-4_Benchmark-enhancedV13-xccdf.xml",
       "source_directory": "28-U_MOZ_Firefox_Windows_V6R8_STIG_SCAP_1-4_Benchmark-enhancedV13-signed",
       "source_xml_sha256": "82d9fb9f83454583c9eb631f12f910a7f3424bd1ab92ba2833abeb9782bf0665",
       "source_zip_sha256": "ad37668f0f43cd0b973e7544ad1d44e21dac9388f750fa2dab2c43893e781f41",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 204,
@@ -541,15 +541,15 @@
       "benchmark_version": {
         "value": "002.009.015"
       },
-      "package_digest": "31cf45eb82de8febf317a22957b774fb27234a07ae3ac5c90845b6171e74c8c2",
+      "package_digest": "e39a249b4a1522883375f41fd46c64ef057eed4083462daf4d5164873f79bbee",
       "package_member_count": 204,
-      "scapng_archive_bytes": 228604,
-      "scapng_archive_sha256": "9defa04e87443500807eb2c3819e0df5cbdc9110dba8e6837cebbc4e061ccbae",
+      "scapng_archive_bytes": 230867,
+      "scapng_archive_sha256": "459198924fcdf81422b70e8dd213387fdeb1b1a682e57560ad8c4e0d27275a8b",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Defender_Antivirus_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV15-xccdf.xml",
       "source_directory": "29-U_MS_Defender_Antivirus_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV15-signed",
       "source_xml_sha256": "b8241948efe05f0129f37a58308388fc4ebec849129b6c8a89d938800cf49582",
       "source_zip_sha256": "8f0b317cd9c17bc27f3285a5e8810a6560c0ac8ffe475a6d6e7bd72dae5fefd6",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 36,
@@ -560,15 +560,15 @@
       "benchmark_version": {
         "value": "002.008.015"
       },
-      "package_digest": "8a829843aee533a48e4d2053cf9a5281621976234d8fe2b790e6311d5edf410c",
+      "package_digest": "d661a9a010c580fc5c88b5ae437e65025cb3f15cf1310eb6c70db4e20c3b124f",
       "package_member_count": 36,
-      "scapng_archive_bytes": 50328,
-      "scapng_archive_sha256": "35c0b3239410fb0f092cd4c5207ef6478b211d12f4c5f76d6f42e5e276f57fab",
+      "scapng_archive_bytes": 53182,
+      "scapng_archive_sha256": "9e0daf4fd70833e91d1b289e7d5ec97e1ad4487b9fe25f40633ce8c157064690",
       "source_component": "scap_mil.disa.stig_comp_U_MS_DotNet_Framework_4-0_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV15-xccdf.xml",
       "source_directory": "30-U_MS_DotNet_Framework_4-0_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV15-signed",
       "source_xml_sha256": "d9bfbef26b05b11cd346f7873338877b8881df8ec1416789ec56c732243f20d0",
       "source_zip_sha256": "9578b414bc8e406e15226b91d663d31f227f1164f8bca7c4d5ea3507d8f520c9",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 181,
@@ -579,15 +579,15 @@
       "benchmark_version": {
         "value": "002.005.016"
       },
-      "package_digest": "e4fea93e293f7f1de363b4996d3679819e423a1835086ed836cc8a1508368bdf",
+      "package_digest": "20f8e422b692503be94b1df081bd54aa6395ca2eeaf5fccd7d8c328bae6505e2",
       "package_member_count": 181,
-      "scapng_archive_bytes": 191527,
-      "scapng_archive_sha256": "6d1f7e1472d0bb77d56a7f196da01f3af3abb87b25603678c026b37370412ea1",
+      "scapng_archive_bytes": 194105,
+      "scapng_archive_sha256": "ddfd3d4819acaf46f2cc49a1dc89de222975143fcd99c8a3f858220996f4642b",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Edge_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV16-xccdf.xml",
       "source_directory": "31-U_MS_Edge_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV16-signed",
       "source_xml_sha256": "c509b6391a5a059d3f38a1a5560d4b356394ab19f3828152dac4f05495e74a7b",
       "source_zip_sha256": "612a1ee2696ca6453cdc363f236c364549981b5ef84a4cc9144afb9dafc77339",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 188,
@@ -598,15 +598,15 @@
       "benchmark_version": {
         "value": "002.002.001.001"
       },
-      "package_digest": "91dedad7dcfec5a2d0ee9b61df8d54557672b1707819c2a0b9be14b6c7b0ab8e",
+      "package_digest": "d49fb7527761b1eb275322b39c510a8b469dc92cad0182dc122cc6427c220770",
       "package_member_count": 188,
-      "scapng_archive_bytes": 221902,
-      "scapng_archive_sha256": "3a0723aa845c971047cc5db05247707f01127d99131d273cde88a99ff3cdf868",
+      "scapng_archive_bytes": 224428,
+      "scapng_archive_sha256": "01b73600639d089152aea206e68a687e2877d50ecf137b1820cdb032354594f2",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_Exchange_2019_Edge_Server_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV1-xccdf.xml",
       "source_directory": "32-U_MS_Exchange_2019_Edge_Server_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV1-signed",
       "source_xml_sha256": "096ee72392431cb1457f921808d82100d71bac9206c49db92ffb7fcf04d7f830",
       "source_zip_sha256": "b6bd7ad2a458f464eca99deb9eac50aaeafa74d435cf0bb2ca76d0424d916692",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 184,
@@ -617,15 +617,15 @@
       "benchmark_version": {
         "value": "002.003.001.001"
       },
-      "package_digest": "bb909bb20b238968cd242e6b58c477f6d2c7023b5d1374973f9d17bb4dca439c",
+      "package_digest": "b64a119b805ce2979435a419e031c439fc084ad8982500acff4463bc0696a77e",
       "package_member_count": 184,
-      "scapng_archive_bytes": 216448,
-      "scapng_archive_sha256": "f2a0844b9ed69523dabba9888b313920ce3036e3277446616af794b2617abafb",
+      "scapng_archive_bytes": 219029,
+      "scapng_archive_sha256": "ba17da90e0798e8f3bdac4d2abf6e193abcdbce6d970a17d47de5d8c2dee6631",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_Exchange_2019_Mailbox_Server_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV1-xccdf.xml",
       "source_directory": "33-U_MS_Exchange_2019_Mailbox_Server_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV1-signed",
       "source_xml_sha256": "47babe102898333d41e4932d861dec016e587b4babb88f2c82648b508cb8b015",
       "source_zip_sha256": "46497542771fd7841cd96745d61dbdeb8ccf0d082415dcfa64a6694bf365f8f9",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 195,
@@ -636,15 +636,15 @@
       "benchmark_version": {
         "value": "002.009.017"
       },
-      "package_digest": "92f2f653217c139116e3b5476cbe728e3167717b2b17a5693ba376124c8cfc97",
+      "package_digest": "267abec66df36e90157f84fdc5a5f65a3c99ebdf870cd12f5b5ae54c2713fec4",
       "package_member_count": 195,
-      "scapng_archive_bytes": 223024,
-      "scapng_archive_sha256": "b7b02f72143973b2ea868827b1c7bfbfd24a8f395e14a2824379672d979ca430",
+      "scapng_archive_bytes": 225139,
+      "scapng_archive_sha256": "5d7ed29a43b7c99a7c74d58e9c05c8c504ed3869ab9b7281a3f250d0e2d3af08",
       "source_component": "scap_mil.disa.stig_comp_U_MS_IE11_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV17-xccdf.xml",
       "source_directory": "34-U_MS_IE11_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV17-signed",
       "source_xml_sha256": "ea69d2ef023d4a7d2a9f4815b3321955bf6b0960c4a33de8d9069c0369eafbf1",
       "source_zip_sha256": "c0d20d64249769c052f8ff9ecef3ddffb2944064b6211a9c8afb3f6dfb962f81",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 94,
@@ -655,15 +655,15 @@
       "benchmark_version": {
         "value": "003.006.018"
       },
-      "package_digest": "c1e7c6a2a706d57b469d08a3cb6e79c40867d0538b0f1f88358627f74aa888ed",
+      "package_digest": "a94fa20b85f477c66830eaa187ea12ee6638dfaa680866fbc337f9d7f992a1f0",
       "package_member_count": 94,
-      "scapng_archive_bytes": 110734,
-      "scapng_archive_sha256": "afef93528d5a6f7ab657aba04fce24600b1fc2d2ce34b621398aa9d916f9cadf",
+      "scapng_archive_bytes": 113479,
+      "scapng_archive_sha256": "cc11d7f070c784ecce756961898eb9b7deaa81986d75f8f54c01067229f221d3",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_IIS_10-0_Server_V3R4_STIG_SCAP_1-4_Benchmark-enhancedV18-xccdf.xml",
       "source_directory": "35-U_MS_IIS_10-0_Server_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV18-signed",
       "source_xml_sha256": "bdee161e7f794fa58ef4020ee9fda2a0cae26aa352f7109690507a900b375d99",
       "source_zip_sha256": "8bfa016748ea4c6478655a6777dc2aab9d601581b0429388e4d1ba0e3696ca1b",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 121,
@@ -674,15 +674,15 @@
       "benchmark_version": {
         "value": "002.014.019"
       },
-      "package_digest": "3a7ff965c7fc27441d87f4514abb977e8e6b196b4f19b0e8c2d07b7a367d7801",
+      "package_digest": "25da98dbaeb957e4d0eac060ba6ce8754e53556d081b479bfdc351c01926911c",
       "package_member_count": 121,
-      "scapng_archive_bytes": 144515,
-      "scapng_archive_sha256": "d61427aeefe6f0c867263009184d82ce77908cbbf625d71c16a85396790c5b8f",
+      "scapng_archive_bytes": 147179,
+      "scapng_archive_sha256": "9f3ab133a8d5fa05ad02d3100469a68b41959a28b19910eb4b73613c50a6dd53",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_IIS_10-0_Site_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV19-xccdf.xml",
       "source_directory": "36-U_MS_IIS_10-0_Site_V2R14_STIG_SCAP_1-4_Benchmark-enhancedV19-signed",
       "source_xml_sha256": "0c68654fd568ff589f2e2eb135e674e5e2a800a0f77c587cea07bcb4ee5ad2d4",
       "source_zip_sha256": "0b97a739e3b9414fdc93d0bee9f2b71e9f0064ee716acb6bf64cef1cc39f29ae",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 93,
@@ -693,15 +693,15 @@
       "benchmark_version": {
         "value": "002.007.013"
       },
-      "package_digest": "162949dec005269790a9201e427f019a3061dd9e79e9ccc60bf80d71ad589bd0",
+      "package_digest": "89efb82c2def0746172842f7c61326582b8a59932a805db892c585916738dc5d",
       "package_member_count": 93,
-      "scapng_archive_bytes": 111397,
-      "scapng_archive_sha256": "8c23cf5025f323769052995410aad718841fdbc812828e76b3155417883ac421",
+      "scapng_archive_bytes": 114109,
+      "scapng_archive_sha256": "180484f16044e68b5e8a7b5b1b073762997115b4f0c49f85003871d294848bc4",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_IIS_8-5_Server_V2R7_STIG_SCAP_1-4_Benchmark-enhancedV13-xccdf.xml",
       "source_directory": "37-U_MS_IIS_8-5_Server_V2R7_STIG_SCAP_1-4_Benchmark-enhancedV13-signed",
       "source_xml_sha256": "74d87330418f0721dff97e16390c64a7bb34cea7b485f271d7be58fe9a1daad1",
       "source_zip_sha256": "3b2f7aa396dbfc647b73de8f7506a5bca1578ff5b79f96d40d13859da57613e4",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 115,
@@ -712,15 +712,15 @@
       "benchmark_version": {
         "value": "002.009.013"
       },
-      "package_digest": "aa7c29d19f3688a811d6ea0fa6576efb9c47d9d527fcb42dc134f7bfeafea38b",
+      "package_digest": "a46a50eaf39cd797b325b31dbe80643c45ebd32d4ac8cb92ca9a22eae2a93186",
       "package_member_count": 115,
-      "scapng_archive_bytes": 139826,
-      "scapng_archive_sha256": "9d2054de69f343e74aefb7ed1091c9690161b8107a4104134f15c359988fcf34",
+      "scapng_archive_bytes": 142538,
+      "scapng_archive_sha256": "981b6ebdfa48a0c64291ca562eec52235de81be1f3e07cab56ddd84eb185a219",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_IIS_8-5_Site_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV13-xccdf.xml",
       "source_directory": "38-U_MS_IIS_8-5_Site_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV13-signed",
       "source_xml_sha256": "4a7f864f865bb449c522d4466f78791019d83c05de8f60623cbd1e90eb1ea92a",
       "source_zip_sha256": "21f5e5e7809b14e8bfb21b4571f156bb150a3db0afe449d2fdb0da9d06add27f",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 428,
@@ -731,15 +731,15 @@
       "benchmark_version": {
         "value": "003.008.011"
       },
-      "package_digest": "9af8e631afb054d368b42dcdcf84ea6db92f4051980c5d57161223e381c07669",
+      "package_digest": "828e6ef8c2e979523575b620ba479cc410b9b6d03ebb1355cee0a6ca836e07c4",
       "package_member_count": 428,
-      "scapng_archive_bytes": 529253,
-      "scapng_archive_sha256": "acaa9379a78b545adaed9618e6662b0705b0d2fa52bbc4c1871cb0ed9b46c652",
+      "scapng_archive_bytes": 528864,
+      "scapng_archive_sha256": "46d01b11d6d9a18519cf9efe4bf1979336cbd6d1fa78572cef906cf45dd09d06",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Office_365_ProPlus_V3R8_STIG_SCAP_1-4_Benchmark-enhancedV11-xccdf.xml",
       "source_directory": "39-U_MS_Office_365_ProPlus_V3R8_STIG_SCAP_1-4_Benchmark-enhancedV11-signed",
       "source_xml_sha256": "f596b1924113844f7d7ffec9a7413613a044ac970069025354db16ea93d5350a",
       "source_zip_sha256": "1129b2253c25cc52ff59a9c0a9a3213cf011cbccea801046514ec0ed8bb3c2eb",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 39,
@@ -750,15 +750,15 @@
       "benchmark_version": {
         "value": "002.004.012"
       },
-      "package_digest": "67e176baf7b8bd1c99cc04110cf5b084e5a72c62dfc75f3a9f3fe2bf14425012",
+      "package_digest": "49f1503592c681a61a7ad99fad9c4196f062d98f27422903a720c6a2e3bba8ea",
       "package_member_count": 39,
-      "scapng_archive_bytes": 43744,
-      "scapng_archive_sha256": "eef24c72da5c9037e0ed53ff06aaf36848d3977e234f1e02f38628d91f08c3e9",
+      "scapng_archive_bytes": 46669,
+      "scapng_archive_sha256": "214816261a454fcca019ede88bda15f39e43a7da6d4dbd17054aff910d54943d",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_OneDrive_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV12-xccdf.xml",
       "source_directory": "40-U_MS_OneDrive_V2R4_STIG_SCAP_1-4_Benchmark-enhancedV12-signed",
       "source_xml_sha256": "b66a0fdbb04b1bf9d1e4f4e2e0bb403d9b7fec26920bc77e93bb2e9354a839fa",
       "source_zip_sha256": "144d5d76eefb0707d5afe95ad804f0ee7ca696b061c77093d33892a193f1e592",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 16,
@@ -769,15 +769,15 @@
       "benchmark_version": {
         "value": "003.004.013"
       },
-      "package_digest": "24b35c01fe7bc6d7ba9d5f9a6a43a6c345878fa6bb9ef49fc113272babf061f7",
+      "package_digest": "ea813898fcd1fe3a9d4ee6980d9d8f2f7e7bc3fe7c15e2406cabffce8e4891ec",
       "package_member_count": 16,
-      "scapng_archive_bytes": 21865,
-      "scapng_archive_sha256": "90a242747a157d90124840e617e3288a650a342b32cff7241df0cab5e9197584",
+      "scapng_archive_bytes": 24810,
+      "scapng_archive_sha256": "bada3fff02363a22dbcc489ea8fee08f745b040e08ed04d1d93a3f6339584586",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_U_MS_SQL_Server_2016_Database_V3R3_STIG_SCAP_1-4_Benchmark-enhancedV13-xccdf.xml",
       "source_directory": "41-U_MS_SQL_Server_2016_Database_V3R4_STIG_SCAP_1-4_Benchmark-enhancedV13-signed",
       "source_xml_sha256": "8a287838e9acca4b80b0bc0c403c1ddae0aaaa05562304b789b7731c4e78424b",
       "source_zip_sha256": "b4ec35e6175b37f1e1ac798612092afe54066b8878f9b0ff9126e5b7e787c6ae",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 71,
@@ -788,15 +788,15 @@
       "benchmark_version": {
         "value": "003.006.014"
       },
-      "package_digest": "684a2fe5736a983fda9c58dda2278731243e7fd1648889ccb8cbcbab63a8a9dd",
+      "package_digest": "8e72b4e3effe570c872c79aa49e7070981cac2544715feb28fcd2121a1cdb277",
       "package_member_count": 71,
-      "scapng_archive_bytes": 97028,
-      "scapng_archive_sha256": "0d43017e1c6fb9c9af24a1687fe457dab826661473b8733dbb4db118fbd1e876",
+      "scapng_archive_bytes": 99724,
+      "scapng_archive_sha256": "0452ceed6b0dd4143e17881389f45c6df363bf897d58b6c68ae7376b1f1693e1",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_SQL_Server_2016_Instance_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV14-xccdf.xml",
       "source_directory": "42-U_MS_SQL_Server_2016_Instance_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV14-signed",
       "source_xml_sha256": "7b67232014501bec592db99dc933e37f0d700abedadc077a7b319be3548979e3",
       "source_zip_sha256": "15ac7e34b3fbc687092f71cb62d3043664e34061ddaed81988ce4a7d2cc1a45c",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 16,
@@ -807,15 +807,15 @@
       "benchmark_version": {
         "value": "001.002.008"
       },
-      "package_digest": "4204672232f2ac2414ec8394208a3f6427f598e2e5ab7bf8245cec6b95f189f8",
+      "package_digest": "1845b9d64a52995343b2c335d00f1267d0039abd385e96f75f8c9f5424eb4236",
       "package_member_count": 16,
-      "scapng_archive_bytes": 22083,
-      "scapng_archive_sha256": "817940333e24d66fb5700cdd68e2416d7db9d7a81af4ce7e9859987ff604ebd7",
+      "scapng_archive_bytes": 25026,
+      "scapng_archive_sha256": "448d5cc03a04b0d4be3513c45415826922dbf19790ae9c9cf6a09f543faac334",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_U_MS_SQL_Server_2022_Database_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV8-xccdf.xml",
       "source_directory": "43-U_MS_SQL_Server_2022_Database_V1R2_STIG_SCAP_1-4_Benchmark-enhancedV8-signed",
       "source_xml_sha256": "ee98b81c4155d3f2e326aee8558c997831bfe0e91c115899d0775fd86ada8332",
       "source_zip_sha256": "f278c41721a40c7a80e04e48353e42169747f215377eb63795058166a0b7ce48",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 76,
@@ -826,15 +826,15 @@
       "benchmark_version": {
         "value": "001.003.008"
       },
-      "package_digest": "7cc9a69fbe912194cfccb7cc273c1924bcb96dd77d5ab08870353ef9eeedb254",
+      "package_digest": "1f9f1c216abe82bce629784950ca9517f8e3534297b5ade2ede570a9316e4178",
       "package_member_count": 76,
-      "scapng_archive_bytes": 107072,
-      "scapng_archive_sha256": "e62127916b0230db985e5ef3ccc4b4fc26de527c88befe3f5e8ce38056ad66ab",
+      "scapng_archive_bytes": 109752,
+      "scapng_archive_sha256": "5ae05aba3917c501972909b35f9badb664ad99e563e908f654805e70e68daeac",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_SQL_Server_2022_Instance_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV8-xccdf.xml",
       "source_directory": "44-U_MS_SQL_Server_2022_Instance_V1R3_STIG_SCAP_1-4_Benchmark-enhancedV8-signed",
       "source_xml_sha256": "b145cd2d1214fb6718b75a73be0ca45b4512d30393ef17e9c250bce4df91a8fe",
       "source_zip_sha256": "5a05495768b1076a53ee6089949ba0209a0121d8728e766fd91b4b2442ad0f33",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 687,
@@ -845,15 +845,15 @@
       "benchmark_version": {
         "value": "003.007.017"
       },
-      "package_digest": "d907e732d95468f80f09f50c4003626d4061549adb146d9900546c56173ed1c3",
+      "package_digest": "c7450fa10a5557ec90a217e173a6f05af568394ba64d67aa79a9ce746fd4678c",
       "package_member_count": 687,
-      "scapng_archive_bytes": 758817,
-      "scapng_archive_sha256": "ae4c10988235259aaa3c84a6dc45d2a09a93148062a447393aae9ac650218bcb",
+      "scapng_archive_bytes": 759044,
+      "scapng_archive_sha256": "0b15f49d5c108a83eda79b7000bab5363ae750a68b18a21bf9077cdebd28b1c8",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_10_V3R7_STIG_SCAP_1-4_Benchmark-enhancedV17-xccdf.xml",
       "source_directory": "45-U_MS_Windows_10_V3R7_STIG_SCAP_1-4_Benchmark-enhancedV17-signed",
       "source_xml_sha256": "0b5d63bc5a0a1cfcdb9ebb6b8c2ff84e7d91588efb3f6fbfba5b42e3af66ac63",
       "source_zip_sha256": "8562a9de2792fd97a3d2bc0a4950012a7b51a05d1514bfaf180db7b99bf3baee",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 735,
@@ -864,15 +864,15 @@
       "benchmark_version": {
         "value": "002.010.018"
       },
-      "package_digest": "d37e7886c874f7b14a2edfaff7de623b58d85950c23ac2cec9c2804601d9eb25",
+      "package_digest": "74f867c2d8bd952586bbcb7a70b32b5689c50cdf32845e193d7c9212090dc863",
       "package_member_count": 735,
-      "scapng_archive_bytes": 812009,
-      "scapng_archive_sha256": "4f7929ed84660485fcbb3e53683709dd9dd5bb7de48c8906f83a7bf7d5e31502",
+      "scapng_archive_bytes": 811975,
+      "scapng_archive_sha256": "fd491a7d13177efda215fee1dbe9187ac163de7873f90e3f834fdbf376ed4863",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_11_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV18-xccdf.xml",
       "source_directory": "46-U_MS_Windows_11_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV18-signed",
       "source_xml_sha256": "cfc5061d275235f6c5e0719cc384fb887f8624ae6e0dbac03f4a9cb3f43c06a5",
       "source_zip_sha256": "e4b8d55b58aa80124bd0974977af4c7f7bde35c748e2940e02857419292d8c3d",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 538,
@@ -883,15 +883,15 @@
       "benchmark_version": {
         "value": "003.006.013"
       },
-      "package_digest": "c39a7a26c58ae583c6197bde8db1d80344da3566219b9b1d3cadbd2a6d53c755",
+      "package_digest": "f4e8181dc3ad4f94f214e68ac7868f8477c32650676a47feb296c04aac523587",
       "package_member_count": 538,
-      "scapng_archive_bytes": 632849,
-      "scapng_archive_sha256": "3f104575e470503d92c21e30824918e454abdb55f46bdb01f28df530ddb8b118",
+      "scapng_archive_bytes": 633439,
+      "scapng_archive_sha256": "c6452f2245ca254049abad5ea5451b75be159deb0313488dc570be3a1902cb15",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_2012_and_2012_R2_DC_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV13-xccdf.xml",
       "source_directory": "47-U_MS_Windows_2012_and_2012_R2_DC_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV13-signed",
       "source_xml_sha256": "b6447013a8fb9e6bd29d1b41b5adbfa2b2d7c0266964f2dad5bde370180c61f0",
       "source_zip_sha256": "ecba937d43efc0a72037eefb501b46a2e417158088b2f2699f2c86b68bd1de9c",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 453,
@@ -902,15 +902,15 @@
       "benchmark_version": {
         "value": "003.006.013"
       },
-      "package_digest": "b88cebc9871a50aa2b1dc72798e7fc818bcc2e2eb2dfac0fcdad3d87fbab91ad",
+      "package_digest": "bdd3d8d505a1873c2c85a52ce9878bc762e1b6705832030e57308f90ea6483a4",
       "package_member_count": 453,
-      "scapng_archive_bytes": 520417,
-      "scapng_archive_sha256": "c4375505b3cbf19c4ec4b16b309c48f8ebc704a735f57287d16836f54f43ea26",
+      "scapng_archive_bytes": 521417,
+      "scapng_archive_sha256": "05ff66af061f7decd182f37a301f559dc1553530e8e551a9ccb8b9b06d46e685",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_2012_and_2012_R2_MS_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV13-xccdf.xml",
       "source_directory": "48-U_MS_Windows_2012_and_2012_R2_MS_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV13-signed",
       "source_xml_sha256": "8b0109941efa09fd9ed02db6bb9943ba1a409ea21395a834c6720c4173c44182",
       "source_zip_sha256": "3ad256b29d6f85fe69ba9a14b18502a6f50e923faea2880d9ce10246f780a50a",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 5,
@@ -921,15 +921,15 @@
       "benchmark_version": {
         "value": "002.003.014"
       },
-      "package_digest": "1e86bffd57a69e4c5d4ee2449f96d33954b7c6a19144be02d28916e33c68049e",
+      "package_digest": "8bf8808684f388208c0c690f51ae836e274f290a1d0577271268c5a85306d72b",
       "package_member_count": 5,
-      "scapng_archive_bytes": 6838,
-      "scapng_archive_sha256": "92842b02939630e6186bb50c871b93d9f5b0f25da960a9d1b4184bab5dd357a6",
+      "scapng_archive_bytes": 9792,
+      "scapng_archive_sha256": "1933594943b3b484f7991a7fde95ccf96794d0677df52c03d56fcad883eb6784",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_Defender_Firewall_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV14-xccdf.xml",
       "source_directory": "49-U_MS_Windows_Defender_Firewall_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV14-signed",
       "source_xml_sha256": "4291cb4de56709745b78efab402fc8578d633ece72af02bf8be513da9d26ecd5",
       "source_zip_sha256": "d16c868152e14bab0a1e2ecdfa6ec889972e068625d4d20d4ac3f861ff2009ca",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 544,
@@ -940,15 +940,15 @@
       "benchmark_version": {
         "value": "002.008.019"
       },
-      "package_digest": "cdd1dd4d3017792e34043cd42be2dd34184209a5f54617431acefc926971c26b",
+      "package_digest": "23d02b8170686272df97eda04e22b7e1b0aea0dda33594959d6c5f21c5b66a84",
       "package_member_count": 544,
-      "scapng_archive_bytes": 640811,
-      "scapng_archive_sha256": "ef66b357728c1efff88416292a26c8dbee87e0e6f329ac0c6575d70dee0101f0",
+      "scapng_archive_bytes": 641077,
+      "scapng_archive_sha256": "e08d0b0e40d6e6a0cf9ff4854c22540e2458e40409bcb6015588619fe16be3d1",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_Server_2016_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV19-xccdf.xml",
       "source_directory": "50-U_MS_Windows_Server_2016_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV19-signed",
       "source_xml_sha256": "ec3c6906bf80a50aa354bf8a9ee8db17ddfcf7580351248eb47d31df58ea1557",
       "source_zip_sha256": "76cf6a14fefd077136d9a23a6ba4a30c82a0b254adc8cf2abd88592dc30776a8",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 793,
@@ -959,15 +959,15 @@
       "benchmark_version": {
         "value": "003.009.019"
       },
-      "package_digest": "f2f8e88bfe925ec89b2c091894b06c1a42b15454737686406bd13f91e7fbe203",
+      "package_digest": "bdd576ef36f363630cf9c099e7b2980c0e965f3b46b48c6af9d7e7d0767d7add",
       "package_member_count": 793,
-      "scapng_archive_bytes": 910326,
-      "scapng_archive_sha256": "6904c8efba3dcfa7f0dc39e2a5ea5873942eabce73909b8bbaaec9b816675fae",
+      "scapng_archive_bytes": 909355,
+      "scapng_archive_sha256": "18572f47bf0452a3df99ef167ee688a3113ffb7d10ad6ee855a4702a6f3e8c48",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_Server_2019_V3R9_STIG_SCAP_1-4_Benchmark-enhancedV19-xccdf.xml",
       "source_directory": "51-U_MS_Windows_Server_2019_V3R9_STIG_SCAP_1-4_Benchmark-enhancedV19-signed",
       "source_xml_sha256": "9a0a5a76b3a1c6efd4867809d7c4fa5834e2cb441d1513ed7bfa634b9a540fb3",
       "source_zip_sha256": "54113f747a0a256f66b8c8db34763daebee3dc2c769041ec5f043ec7ed5948a1",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 782,
@@ -978,15 +978,15 @@
       "benchmark_version": {
         "value": "002.010.019"
       },
-      "package_digest": "763f6d57771f57e46e700a61f330ca95b8a2060b5b38c3c4dbeb3391b07c93ad",
+      "package_digest": "45c56db87f92340ff1e065ae4a601f6e6e7dcc54f2661f7bbb60e9abfcb8dbf1",
       "package_member_count": 782,
-      "scapng_archive_bytes": 900904,
-      "scapng_archive_sha256": "dac742b65773dd92b7e95f057b578088d054c9564d69c29232952e01c1fce1d2",
+      "scapng_archive_bytes": 899982,
+      "scapng_archive_sha256": "58d19999d852b842521467513a51e072c54c1feb8633d7c82ae7e8eb61081571",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_Server_2022_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV19-xccdf.xml",
       "source_directory": "52-U_MS_Windows_Server_2022_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV19-signed",
       "source_xml_sha256": "5aa05bfaf6cb4d4b43a2da7ed5023d505e8ce1fee6632cfd50b17c7aaf9f379b",
       "source_zip_sha256": "5ba5577961a13ded0d4e9a0c6603f93b8201b4fc74d23ef679eba7726e0182f4",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 822,
@@ -997,15 +997,15 @@
       "benchmark_version": {
         "value": "001.001.001"
       },
-      "package_digest": "15fd4964dac552099507e2963ac5298acf1216d80a26e67dea877712b8deccbf",
+      "package_digest": "8b159e0f46dbbd0412ab28ad568957d1dc9587ec3167cd1a6e7df377d921546d",
       "package_member_count": 822,
-      "scapng_archive_bytes": 950525,
-      "scapng_archive_sha256": "93c28874651eb0aff895ab56af2a12bce320164b0d9b5d8afafcc64e499684f0",
+      "scapng_archive_bytes": 949290,
+      "scapng_archive_sha256": "8ade70b8d63298b46ab2c514947bce583046431c74cd5d38badbf7e10bab537c",
       "source_component": "scap_mil.disa.stig_comp_U_MS_Windows_Server_2025_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV1-xccdf.xml",
       "source_directory": "53-U_MS_Windows_Server_2025_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV1-signed",
       "source_xml_sha256": "52b7918ea577095cb1c130589e5061c52ef4b12370ebb4ce84d2dfba68757440",
       "source_zip_sha256": "2f46264b5fa21c8a033236121794ebe372314bf7458dac0aca4f81179fe7ece0",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 201,
@@ -1016,15 +1016,15 @@
       "benchmark_version": {
         "value": "003.003.008"
       },
-      "package_digest": "9ac6dbb944c3588e6b86cac45dd4d6f63e1e681ff66eca6c232e04fd5a5ac4b7",
+      "package_digest": "3d701d8acc811bd18b102e6adc0553c74d556ee04be35fb881713e47b85add4e",
       "package_member_count": 201,
-      "scapng_archive_bytes": 283966,
-      "scapng_archive_sha256": "e7d4e417964f62d91652e8be51fd737e17734d2ad3ac97b47cafcc435e08b23d",
+      "scapng_archive_bytes": 286212,
+      "scapng_archive_sha256": "d505480a31c03d727177f813073a6ae3bb40a3e0e0df516bd756ccbc2af260b3",
       "source_component": "scap_navy.navwar.niwcatlantic.scc_comp_U_MS_Windows_Server_DNS_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV8-xccdf.xml",
       "source_directory": "54-U_MS_Windows_Server_DNS_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV8-signed",
       "source_xml_sha256": "17ea87e0c528072eef99c7a28e306d9351b5f4b00c7440b13c4bdf00c354d0ba",
       "source_zip_sha256": "f674b67e74acbd3037093d50e33dc20765bd9d45a6c9ed2be5d463d009a6c6b8",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 622,
@@ -1035,15 +1035,15 @@
       "benchmark_version": {
         "value": "003.003.016"
       },
-      "package_digest": "1d8754e501834b5bed6d968ce6cb74f30983fdcf37aeb258aee9fcfdfd1c1c8f",
+      "package_digest": "40f6d5513742762925a9036d9822dfaa1bc39310cb84d50276e897ebfb11c475",
       "package_member_count": 622,
-      "scapng_archive_bytes": 749746,
-      "scapng_archive_sha256": "56c924f7628aa8ece062b729bac2fce451c257369aa6bb52830ea701d77e5cfb",
+      "scapng_archive_bytes": 749414,
+      "scapng_archive_sha256": "364c26d5fd9c3d85ac5d7c356457b75c3d8f39142662cf1c546f7670dc044830",
       "source_component": "scap_mil.disa.stig_comp_U_Oracle_Linux_7_V3R3_STIG_SCAP_1-4_Benchmark-enhancedV16-xccdf.xml",
       "source_directory": "55-U_Oracle_Linux_7_V3R3_STIG_SCAP_1-4_Benchmark-enhancedV16-signed",
       "source_xml_sha256": "487c6f2374b6e1e9996fa7a3c9e6eed9fac6af59a64ef8e967a71364e61a2122",
       "source_zip_sha256": "0235429534dfc1149824f1a6b5144f73e16dc28d84d899c638cc5ede31da8c1a",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 1099,
@@ -1054,15 +1054,15 @@
       "benchmark_version": {
         "value": "002.009.019"
       },
-      "package_digest": "da9542dd62c3fca66bbcbe24dc6412223ed7e3d1e97967f69bd83dab911591a2",
+      "package_digest": "a1bbcc80640ec7361614503eb05320128f38a6f723ddcf3f297b673184757b7a",
       "package_member_count": 1099,
-      "scapng_archive_bytes": 1299710,
-      "scapng_archive_sha256": "54b552ce01edf1ad2cfa17bd28ed6718c1ce9e4b780291806a4120d69d6f30e0",
+      "scapng_archive_bytes": 1297363,
+      "scapng_archive_sha256": "7c86a1cf1b64c60d4c62f3e75b3af237b49a0e8a2bc6230b2325171dc8078f6e",
       "source_component": "scap_mil.disa.stig_comp_U_Oracle_Linux_8_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV19-xccdf.xml",
       "source_directory": "56-U_Oracle_Linux_8_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV19-signed",
       "source_xml_sha256": "dfd7712ac3baef8d57a1904212f0e52678928354d9c9b0e73c02fa25fc7a30c4",
       "source_zip_sha256": "e811aadd425862d0483cb314b8f8f3efe31547dbf287d89da8c3b64efcb09a29",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 1299,
@@ -1073,15 +1073,15 @@
       "benchmark_version": {
         "value": "001.004.005"
       },
-      "package_digest": "446033e1248309fe8f8dd75daf5b4dc28d8e2c93f1af8684959339b482f779b6",
+      "package_digest": "a9df2f8b1a12d59ccc07ab7314305bb3148566429d156f1dc0e5098b3d96e96d",
       "package_member_count": 1299,
-      "scapng_archive_bytes": 1449907,
-      "scapng_archive_sha256": "123e9544845b636f1e15eebb772e39e88b794684d31623d6284a590e7b15d657",
+      "scapng_archive_bytes": 1446679,
+      "scapng_archive_sha256": "efaa0b8942b059981dd839569bef9692a2678b7f2beec9311791f851929d1366",
       "source_component": "scap_mil.disa.stig_comp_U_Oracle_Linux_9_V1R4_STIG_SCAP_1-4_Benchmark-enhancedV5-xccdf.xml",
       "source_directory": "57-U_Oracle_Linux_9_V1R4_STIG_SCAP_1-4_Benchmark-enhancedV5-signed",
       "source_xml_sha256": "a1ebd18e378a28cba2f2479ceeb9813c4672e5083593f2d66e21379077e505e8",
       "source_zip_sha256": "6733abd693380b43b2350c2692775e4ff902f895f16899db97b34fecf7fba74d",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 636,
@@ -1092,15 +1092,15 @@
       "benchmark_version": {
         "value": "003.015.019"
       },
-      "package_digest": "23b4afcb4021f391cc008120a30af66ce09a156c26ba660f3cc205f2b253b496",
+      "package_digest": "64701730375b6fd5caba43c59419f7a7081740c5438d9cb3cd55958e82365afc",
       "package_member_count": 636,
-      "scapng_archive_bytes": 770486,
-      "scapng_archive_sha256": "8248dc7c5b60ed28b0946948928cdb28ac64bc4ed0a9861c1357c22ae5d28405",
+      "scapng_archive_bytes": 769970,
+      "scapng_archive_sha256": "85dcda6d8b0b334a3d71c31a19720c99e990d86ea7744985927c5d9d7997cda9",
       "source_component": "scap_mil.disa.stig_comp_U_RHEL_7_V3R15_STIG_SCAP_1-4_Benchmark-enhancedV19-xccdf.xml",
       "source_directory": "58-U_RHEL_7_V3R15_STIG_SCAP_1-4_Benchmark-enhancedV19-signed",
       "source_xml_sha256": "6137fbf1462b328e08203f6100899688ceb467d0ee4366af91e42886daca2f67",
       "source_zip_sha256": "17c3ddd4d4ae40bd7ca3443dae0a0c9ed921444a57c34bff357f9f885e0d9ab8",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 1088,
@@ -1111,15 +1111,15 @@
       "benchmark_version": {
         "value": "002.008.022"
       },
-      "package_digest": "9e21f3b9886e45bb6b1635b78cc3a8420eee67f08c4114538f4d521a9866e9b2",
+      "package_digest": "a3742d9587d4f28d8eaee3ffe795d14832dc6b6356334516afb4e3acfde81be9",
       "package_member_count": 1088,
-      "scapng_archive_bytes": 1295808,
-      "scapng_archive_sha256": "5a2ee99f2c3f96d4f76a7411b7de2ca5c63d961a1dfecc3024c4fc73d96710d7",
+      "scapng_archive_bytes": 1293416,
+      "scapng_archive_sha256": "6f3d2c7915c3b6d283faef9ac14ee691ba5188d0f5a232b52818960c08f7a2ae",
       "source_component": "scap_mil.disa.stig_comp_U_RHEL_8_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV22-xccdf.xml",
       "source_directory": "59-U_RHEL_8_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV22-signed",
       "source_xml_sha256": "75bc9a36fb1ab48349f653865b93d6715abdce9c49552c9d9710940e54a417ed",
       "source_zip_sha256": "7c3e8df208dd49ea0b9bbb4435e665b814bb69e9ad18853ac91b7f65b0be94b5",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 1309,
@@ -1130,15 +1130,15 @@
       "benchmark_version": {
         "value": "002.009.013"
       },
-      "package_digest": "e6ba6045c303e482ddffad1bfe0f018e7d6019af6f4617166d3501d00870d38c",
+      "package_digest": "bc95bea103a97937e2de9a1f5d7f807e7ba377f0a2a8bce517d3d244106ab8bf",
       "package_member_count": 1309,
-      "scapng_archive_bytes": 1478859,
-      "scapng_archive_sha256": "c587c5b960946a81442743a59edb234ce77d63b399b12cbfd63757968c874134",
+      "scapng_archive_bytes": 1475314,
+      "scapng_archive_sha256": "84b77b28958be5784ec83359d015a0aecfbb5ad52d7f0f42faa3d3696c9520d2",
       "source_component": "scap_mil.disa.stig_comp_U_RHEL_9_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV13-xccdf.xml",
       "source_directory": "60-U_RHEL_9_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV13-signed",
       "source_xml_sha256": "bc0f1c04e3371f52121a71ba3c8fc47095bdfe5356c90992ca232341d25538e4",
       "source_zip_sha256": "70aa6a16221df2c53b094b11b48b16aca1f6d7147c11123b655659ca7711dbb5",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 545,
@@ -1149,15 +1149,15 @@
       "benchmark_version": {
         "value": "003.005.017"
       },
-      "package_digest": "324e035ed2565cca69b90d9cbdde5aef91f4d75c7707b69ecfc3f2b0f03aa5ee",
+      "package_digest": "96a2b3541a86b68a38973c29ce3bf8740f1e76dcb28c01e8900b64c77cc8b85b",
       "package_member_count": 545,
-      "scapng_archive_bytes": 648329,
-      "scapng_archive_sha256": "6dd88011a08c4df548f573d4529b287030d88f3c6746e6407d74d786ed0342a9",
+      "scapng_archive_bytes": 648428,
+      "scapng_archive_sha256": "52da39a901588744e111ce61dce9b418fc2d9fef782220034a1aefff973d3445",
       "source_component": "scap_mil.disa.stig_comp_U_SLES_12_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV17-xccdf.xml",
       "source_directory": "61-U_SLES_12_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV17-signed",
       "source_xml_sha256": "215321ea6d2364e33754b88f89eae53f957cfee7ca9994939b6152ddc8b2dd1c",
       "source_zip_sha256": "c19224227a7719b2b83499495349ca1050bcc9ab534410e69b44c2aed14dcaf5",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 577,
@@ -1168,15 +1168,15 @@
       "benchmark_version": {
         "value": "002.009.019"
       },
-      "package_digest": "4e50c236a7e7df65ae5fd9a160aa0320158eb647e5e8d15e1c49bb40084c956c",
+      "package_digest": "18a139f111195d649ebb8ac83e26af709fe6a61fdaeae82a77dab4d6763f9613",
       "package_member_count": 577,
-      "scapng_archive_bytes": 675990,
-      "scapng_archive_sha256": "41fd59d384b4f6330d8b6f2cb6d65a78280d66177309a813de46512170008c26",
+      "scapng_archive_bytes": 676264,
+      "scapng_archive_sha256": "d8bacb03e1000877ade24d19863458d57d5f61855474d3136eae71d185ae45d1",
       "source_component": "scap_mil.disa.stig_comp_U_SLES_15_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV19-xccdf.xml",
       "source_directory": "62-U_SLES_15_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV19-signed",
       "source_xml_sha256": "7736cbff57c39988aefd5d82308a794f64ce5158314e0232768bb31dd794183a",
       "source_zip_sha256": "9f3905efe7cc8e7e15a3713db86abcec65367d36b771fb32d1f7755213436f9c",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 572,
@@ -1187,15 +1187,15 @@
       "benchmark_version": {
         "value": "003.005.018"
       },
-      "package_digest": "b565659e0cc206f108fa2faa0382a06e0eb4a1e6267af44ecee057a5aea55e54",
+      "package_digest": "1b7d63a93edae1ca38973e806a483f727b59b72600abbc344ebd54ab7e03b483",
       "package_member_count": 572,
-      "scapng_archive_bytes": 637928,
-      "scapng_archive_sha256": "dacc1dd59cce8efcaf8abb8e286e7adbdc58c240096f4f17b354f015bd3770e5",
+      "scapng_archive_bytes": 638568,
+      "scapng_archive_sha256": "62b9f0bfa2007ec319733e0893db2d20468a750fd19c5f2c4e671b0a2df489e8",
       "source_component": "scap_mil.disa.stig_comp_U_SOL_11_SPARC_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-xccdf.xml",
       "source_directory": "63-U_SOL_11_SPARC_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-signed",
       "source_xml_sha256": "c2fd4ffcf5b8c43fd7195997bc3aaea3b4c40a499da013c457350d16e8f21610",
       "source_zip_sha256": "b8ae7486d503b46e25ca885cfd53b9b47c40f313b9b4117683f88102c7222b1d",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 570,
@@ -1206,15 +1206,15 @@
       "benchmark_version": {
         "value": "003.005.018"
       },
-      "package_digest": "914088e8cbe076df4eba22ea79fc7a2888c5270eb16f820af6173bb6e6dc3166",
+      "package_digest": "2894d989e889aa3d88aba9c850fd3e7992e9ee46fc18ff622e9f83954d0520ca",
       "package_member_count": 570,
-      "scapng_archive_bytes": 636372,
-      "scapng_archive_sha256": "0e1684de797e7a3b4614375df0c8443772a75689859f0a85a5088864faab580b",
+      "scapng_archive_bytes": 637006,
+      "scapng_archive_sha256": "c3d38dde8a473dde2b878cd1bdabc1ddabfb363a2d6e48a01829d149e818744d",
       "source_component": "scap_mil.disa.stig_comp_U_SOL_11_X86_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-xccdf.xml",
       "source_directory": "64-U_SOL_11_X86_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-signed",
       "source_xml_sha256": "5f83d7eca3a92b8465c11443798f438e51346f27f3eef0e2ae1200c70f7206e2",
       "source_zip_sha256": "f988154cba7cf0ab39fa3063e510398c716e5d7d5865ae5cc187dc10d2071f2a",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     },
     {
       "authoring_json_count": 654,
@@ -1225,15 +1225,15 @@
       "benchmark_version": {
         "value": "002.007.008"
       },
-      "package_digest": "6d71abedaa6cc93b9f9a6ffcd15b49e180b2422f22b14fe5a9b84a6807532452",
+      "package_digest": "29345965fd97f457bd8ba3f9f582711da1cecee0b8731633af38d18f28ea1e0b",
       "package_member_count": 654,
-      "scapng_archive_bytes": 765606,
-      "scapng_archive_sha256": "37b2dcc41174f787781204eeabcaccfeeb19fd6a93c89243fe24e720f2b74dc2",
+      "scapng_archive_bytes": 765344,
+      "scapng_archive_sha256": "eaad0940d33ea50f87b05c8b8386155d1875ac85e02ae5a2f069534e3f201890",
       "source_component": "scap_mil.disa.stig_comp_U_TOSS_4_V2R7_STIG_SCAP_1-4_Benchmark-enhancedV8-xccdf.xml",
       "source_directory": "65-U_TOSS_4_V2R7_STIG_SCAP_1-4_Benchmark-enhancedV8-signed",
       "source_xml_sha256": "5fe889f41d3e023256bc48740ddf756bc12df0d3ae04d3ac06fb544a38986bae",
       "source_zip_sha256": "fbeda733bc200206f525d5667a8ec30be44a3865b0b48f58d837ad9f74a88b7d",
-      "trust": "source-pinned-unverified"
+      "trust": "development-signed-cms"
     }
   ],
   "converter_mode": {
@@ -1249,7 +1249,7 @@
     "benchmarks": 65,
     "package_assessments": 14808,
     "package_rules": 8120,
-    "scapng_archive_bytes": 26829022,
+    "scapng_archive_bytes": 26918517,
     "scapng_archives": 65,
     "source_rules": 8892,
     "yaml_json_mismatches": 0,
@@ -1269,22 +1269,31 @@
   "purpose": "Inventory and provenance receipt for the full 65-benchmark conversion; no content archive is published by this commit.",
   "qualification_limits": [
     "Conversion and package admission are not native runtime qualification.",
-    "Packages are source-pinned but unsigned/unverified for distribution.",
+    "Every RI package is CMS-signed by the development certificate; the private key is not distributed.",
+    "The development root is not a DoD trust anchor; replace it with CAC/HSM-backed signing before production.",
     "Upstream redistribution/licensing review is pending.",
     "No SCC equivalence claim is made."
   ],
   "release_assets": {
     "authoring": "scap-ng-content-0.1.0-20261207-authoring.tar.zst",
     "manifest": "full65-20261207-candidate.json",
-    "ri": "scap-ng-content-0.1.0-20261207-ri.tar.zst"
+    "ri": "scap-ng-content-0.1.0-20261207-ri-signed-dev.tar.zst"
   },
   "ri_commit": "1887a26f287e45154e130d7ec80a0de228ecff7e",
   "schema_commit": "2d983fcbd7b2367d567ca8ccc689a378d08905e4",
   "schema_family_sha256": "dc650646a24e727e68de242027cca3058683accc531f07bf6ace217609755b24",
-  "signature_policy": "production packages require CMS signatures chaining to the RI configured/bundled trust root; no signing key was available in this generation run",
-  "signature_status": "unsigned_candidate_source_pinned_unverified",
+  "signature_policy": "each RI package manifest is CMS-signed; the RI must trust the configured or bundled public root; private signing keys are never distributed",
+  "signature_status": "development_signed_cms_verified",
+  "signing": {
+    "certificate_sha256": "dc7ea0bd9dcb5ca432d81e2d211848f7218e43af292f09d65058c7f8e5b8e2ea",
+    "format": "cms-detached-der",
+    "private_key_published": false,
+    "qualification": "development-only; replace with approved DoD CAC/HSM signer before production publication",
+    "scope": "each RI .scapng package manifest",
+    "trust_label": "scap-ng-dev-root-2026"
+  },
   "source_commit": "8c8e5dff860af6b1290ee9273a282db24278f8d5",
   "source_repository": "niwc-atlantic/scap-content-library",
-  "status": "candidate_unverified_not_published",
+  "status": "draft_development_signed_not_production",
   "tools_commit": "9fd21f5d628d42987de28eac28b8d120ad9cd70e"
 }
