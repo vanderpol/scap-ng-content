@@ -10,6 +10,7 @@
 !/packages/README.md
 /manifests/*
 !/manifests/README.md
+!/manifests/*.json
 /bundles/*
 !/bundles/README.md
 
