@@ -16,8 +16,11 @@ authoring YAML          execution JSON
 (editor input)          (RI package input)
 ```
 
-The converter emits both representations. A package builder validates the JSON
-against the pinned canonical schema and creates the `.scapng` package. The
+The converter emits the authoring YAML and its equivalent authoring JSON, plus
+the execution JSON used to create the package. The authoring JSON is retained
+for converter/editor round-trip and provenance checks; it is not a separate RI
+input. A package builder validates the execution JSON against the pinned
+canonical schema and creates the `.scapng` package. The
 editor consumes YAML for authoring and must regenerate the execution package
 when a user changes it. The RI consumes only the validated execution package.
 
@@ -45,7 +48,8 @@ Release assets use this logical structure:
 ```text
 content-bundle/
   manifest.json
-  authoring/<benchmark-id>/<revision>/*.yaml
+  authoring/<benchmark-id>/<revision>/**/*.yaml
+  authoring/<benchmark-id>/<revision>/**/*.json
   packages/<benchmark-id>/<package-digest>/*.json
   packages/<benchmark-id>/<package-digest>/manifest.json
   receipts/generation-receipt.json

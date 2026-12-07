@@ -12,6 +12,8 @@ release; neither repository maintains a second converted copy.
 A content release may contain two linked representations of each Benchmark:
 
 - **Authoring YAML** under `authoring/`: the editor-readable and editable form.
+- **Authoring JSON** alongside the YAML: the converter's machine-readable
+  authoring projection and round-trip/provenance reference.
 - **Execution JSON** under `packages/`: the schema-validated form assembled into
   an RI-installable `.scapng` package.
 
