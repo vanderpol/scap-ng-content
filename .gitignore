@@ -1,0 +1,19 @@
+# Generated content bundles and extracted package trees
+*.scapng
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+/authoring/*
+!/authoring/README.md
+/packages/*
+!/packages/README.md
+/manifests/*
+!/manifests/README.md
+/bundles/*
+!/bundles/README.md
+
+# Local staging and credentials
+.staging/
+*.pem
+*.key
