@@ -14,8 +14,14 @@ A content release may contain two linked representations of each Benchmark:
 - **Authoring YAML** under `authoring/`: the editor-readable and editable form.
 - **Authoring JSON** alongside the YAML: the converter's machine-readable
   authoring projection and round-trip/provenance reference.
-- **Execution JSON** under `packages/`: the schema-validated form assembled into
-  an RI-installable `.scapng` package.
+- **Execution JSON** under `packages/`: the schema-validated unpacked form used
+  to assemble the RI package.
+- **SCAP-NG archives** under `archives/`: the `.scapng` distribution/install
+  artifacts consumed by the RI.
+
+The converter's current internal staging tree may contain a `direct-slice`
+component. That is an implementation/staging name, not a Benchmark identity or
+published content namespace; release packaging removes it.
 
 The two forms are not independent sources of truth. A release manifest links
 them to the same source identity, converter revision, canonical schema revision,

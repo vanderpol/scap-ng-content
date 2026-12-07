@@ -16,6 +16,9 @@ authoring YAML          execution JSON
 (editor input)          (RI package input)
 ```
 
+The converter may emit these documents below its internal
+`authoring/direct-slice` staging directory. That name is not part of the
+published content contract. The release builder removes the staging component.
 The converter emits the authoring YAML and its equivalent authoring JSON, plus
 the execution JSON used to create the package. The authoring JSON is retained
 for converter/editor round-trip and provenance checks; it is not a separate RI
@@ -51,6 +54,7 @@ content-bundle/
   authoring/<benchmark-id>/<revision>/**/*.yaml
   authoring/<benchmark-id>/<revision>/**/*.json
   packages/<benchmark-id>/<package-digest>/*.json
+  archives/<benchmark-id>/<package-digest>.scapng
   packages/<benchmark-id>/<package-digest>/manifest.json
   receipts/generation-receipt.json
   receipts/checksums.txt
