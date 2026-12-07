@@ -74,3 +74,22 @@ source history.
 The release manifest must identify the canonical schema family and package
 format. Consumers reject incompatible or unverifiable packages rather than
 silently treating them as empty content or falling back to a different schema.
+
+## Separate release assets
+
+A release publishes two content archives with one shared manifest:
+
+- `scap-ng-content-<release>-authoring.*`: YAML, authoring JSON, and editor
+  provenance;
+- `scap-ng-content-<release>-ri.*`: `.scapng` package archives for RI
+  installation.
+
+The unpacked `packages/` tree is a qualification/staging form, not required in
+the RI distribution archive. The two release manifests cross-reference the same
+Benchmark IDs, source pins, authoring hashes, package digests, and archive
+hashes.
+
+An unsigned candidate must state `source-pinned-unverified` explicitly. A
+production RI release requires CMS package signatures whose signer chains to a
+trust root shipped or configured for that RI; a converter cannot silently
+substitute a different certificate.

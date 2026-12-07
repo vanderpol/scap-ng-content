@@ -42,13 +42,17 @@ archives or generated content until redistribution has been reviewed.
 ## Planned release asset
 
 ```text
-scap-ng-content-<release>.tar.zst
-scap-ng-content-<release>.zip
+scap-ng-content-<release>-authoring.tar.zst
+scap-ng-content-<release>-ri.tar.zst
 manifest.json
 generation-receipt.json
 checksums.txt
 signatures/
 ```
+
+The authoring and RI archives are separate release assets. The authoring
+archive is for editor workflows; the RI archive contains `.scapng` installation
+artifacts. They share one manifest and release identity.
 
 The RI installs the validated execution packages into its content store. The
 editor opens the corresponding authoring YAML and uses the same release manifest

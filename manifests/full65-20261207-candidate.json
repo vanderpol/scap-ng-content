@@ -1273,9 +1273,16 @@
     "Upstream redistribution/licensing review is pending.",
     "No SCC equivalence claim is made."
   ],
+  "release_assets": {
+    "authoring": "scap-ng-content-0.1.0-20261207-authoring.tar.zst",
+    "manifest": "full65-20261207-candidate.json",
+    "ri": "scap-ng-content-0.1.0-20261207-ri.tar.zst"
+  },
   "ri_commit": "1887a26f287e45154e130d7ec80a0de228ecff7e",
   "schema_commit": "2d983fcbd7b2367d567ca8ccc689a378d08905e4",
   "schema_family_sha256": "dc650646a24e727e68de242027cca3058683accc531f07bf6ace217609755b24",
+  "signature_policy": "production packages require CMS signatures chaining to the RI configured/bundled trust root; no signing key was available in this generation run",
+  "signature_status": "unsigned_candidate_source_pinned_unverified",
   "source_commit": "8c8e5dff860af6b1290ee9273a282db24278f8d5",
   "source_repository": "niwc-atlantic/scap-content-library",
   "status": "candidate_unverified_not_published",
