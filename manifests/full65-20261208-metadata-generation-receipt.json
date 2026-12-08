@@ -1,0 +1,24 @@
+{
+  "converter_commit": "6661194",
+  "manifest_sha256": "eba9ccda867e393b41638a859a840c6d8a8b01e9eb8584a1ef9cc110d39f9d48",
+  "metadata_projection": {
+    "rules_changed": 8545,
+    "rules_with_identifiers": 8545,
+    "rules_with_references": 8545,
+    "rules_with_remediation": 8545,
+    "source_metadata": [
+      "ident",
+      "reference",
+      "fix",
+      "fixtext"
+    ],
+    "source_repository_commit": "543f06048a7a6b418649f45d8d3e9b6dc1d551b1"
+  },
+  "packages": 65,
+  "qualification_limits": [
+    "authoring-converted-unverified; package admission and CMS signing completed",
+    "No SCC equivalence or native Windows execution claim",
+    "Development signer is not a production trust anchor"
+  ],
+  "status": "development_signed_authoring_and_ri_metadata_projection"
+}
