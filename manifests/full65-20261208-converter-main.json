@@ -1,0 +1,1192 @@
+{
+  "canonical_schema": "vanderpol/scap-ng",
+  "canonical_schema_commit": "2d983fcbd7b2367d567ca8ccc689a378d08905e4",
+  "conversion_mode": "--all-rules --include-applicability (production/default)",
+  "converter_commit": "6661194a9bbca7b4227f452777d8da302f800165",
+  "converter_repository": "vanderpol/scap-ng-tools",
+  "format": "scap-ng-content-release/1",
+  "proof_boundary": "authoring conversion, package admission, and CMS signing completed; no SCC equivalence or native Windows execution claim",
+  "release": "0.1.0-20261208-converter-main",
+  "results": [
+    {
+      "archive_bytes": 604667,
+      "archive_sha256": "733a1a89eb6fc951e9a39638836c1f593e3fafb0bf58c19e024462a25c9aa307",
+      "authoring_bytes": 1927027,
+      "authoring_json_count": 480,
+      "authoring_tree_sha256": "180bb5bc2907bd6c95e380974587b63255c5a580dce606d4cd6cf2a888b9b73f",
+      "authoring_yaml_count": 480,
+      "benchmark_id": "benchmark-xccdf-gov-nist-mscp-content-benchmark-app-04dad7c8db36",
+      "benchmark_version": {
+        "value": "001.004.007"
+      },
+      "package_digest": "f33cf91b8d66d227e94255cf64fec80f65cdbf78e74c28ba924100aa118520f4",
+      "package_manifest_sha256": "f33cf91b8d66d227e94255cf64fec80f65cdbf78e74c28ba924100aa118520f4",
+      "package_member_count": 483,
+      "rules": 160,
+      "source": "U_Apple_macOS_26_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV7-signed.zip",
+      "source_sha256": "7d6387c803eda110f32e439e23ffa5853c27e20c4d24d0b4fde3269e7457861d"
+    },
+    {
+      "archive_bytes": 430257,
+      "archive_sha256": "7b73751cd2ce5d8b5451b295c4a0e375f55cda1d804640c4b6be7b5230722f7f",
+      "authoring_bytes": 1389983,
+      "authoring_json_count": 331,
+      "authoring_tree_sha256": "ae06fd93fbb660a908d7514500e276d49cd2db6a78a2a080e54f0b4cbae87e86",
+      "authoring_yaml_count": 331,
+      "benchmark_id": "benchmark-xccdf-gov-nist-mscp-content-benchmark-app-730923f7d5e4",
+      "benchmark_version": {
+        "value": "001.005.009"
+      },
+      "package_digest": "a0ca416e14bf7d56d1dc7793da005d70b386ae3a91203bdf8a4ca76749f913c9",
+      "package_manifest_sha256": "a0ca416e14bf7d56d1dc7793da005d70b386ae3a91203bdf8a4ca76749f913c9",
+      "package_member_count": 334,
+      "rules": 113,
+      "source": "U_Apple_macOS_13_V1R5_STIG_SCAP_1-4_Benchmark-enhancedV9-signed.zip",
+      "source_sha256": "2ca74cef313ceebc7d1ca76b7df8855a44617ac8f9d1bd75cef57ef34219c4a9"
+    },
+    {
+      "archive_bytes": 581556,
+      "archive_sha256": "100f0fbc769dd2f7d341f5822da88b579f84fbb416be3dfddd064554be3adcf5",
+      "authoring_bytes": 1847602,
+      "authoring_json_count": 467,
+      "authoring_tree_sha256": "e2ebca622959a8a6032c60f665fe2d592af7042ef832d9d98dc7ea23e0e7775b",
+      "authoring_yaml_count": 467,
+      "benchmark_id": "benchmark-xccdf-gov-nist-mscp-content-benchmark-app-bd0e2800e59c",
+      "benchmark_version": {
+        "value": "002.003.009"
+      },
+      "package_digest": "e72037a2bfb80a08e74cd7f68c3a39e64f53176f63f63ee1d36730882d02af1c",
+      "package_manifest_sha256": "e72037a2bfb80a08e74cd7f68c3a39e64f53176f63f63ee1d36730882d02af1c",
+      "package_member_count": 470,
+      "rules": 156,
+      "source": "U_Apple_macOS_14_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV9-signed.zip",
+      "source_sha256": "b3d67346eac5aefa3732166ab84fcdd0ba6d8c014f20866e18b90278232f01fb"
+    },
+    {
+      "archive_bytes": 600576,
+      "archive_sha256": "5a9d15581704f1cb0f1a2fddd45b6379831a9ada341a511ec898d30adb0ddb55",
+      "authoring_bytes": 1910996,
+      "authoring_json_count": 480,
+      "authoring_tree_sha256": "9bd60dcd2acc57c08e09deb846a978d28c201c0160c6af50ddcad4bc6f541630",
+      "authoring_yaml_count": 480,
+      "benchmark_id": "benchmark-xccdf-gov-nist-mscp-content-benchmark-app-f8507ebb16ce",
+      "benchmark_version": {
+        "value": "001.004.010"
+      },
+      "package_digest": "dc0375bb7feb766b73e613a7ad3022d185f7966b3bc618992b4d94548aebc26e",
+      "package_manifest_sha256": "dc0375bb7feb766b73e613a7ad3022d185f7966b3bc618992b4d94548aebc26e",
+      "package_member_count": 483,
+      "rules": 160,
+      "source": "U_Apple_macOS_15_V1R4_STIG_SCAP_1-4_Benchmark-enhancedV10-signed.zip",
+      "source_sha256": "1cd7c2e151eda46826876179be42a008d7fc8f4c65390b16dba8615af597ebab"
+    },
+    {
+      "archive_bytes": 97493,
+      "archive_sha256": "7b3579e024fde1d7a6799c0cf0b772a7703860156be7aeed581bd80b2ba48708",
+      "authoring_bytes": 318143,
+      "authoring_json_count": 71,
+      "authoring_tree_sha256": "83377e734338fb9e98eb0029b1cdd35dfd0fe0689ab047e7a9ee55af974348d0",
+      "authoring_yaml_count": 71,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-adobe-acrob-f27b3f4bea00",
+      "benchmark_version": {
+        "value": "002.002.003"
+      },
+      "package_digest": "516c8800c1276a21638f592f79d23321d2bd456b5aa04db42399234567746d6e",
+      "package_manifest_sha256": "516c8800c1276a21638f592f79d23321d2bd456b5aa04db42399234567746d6e",
+      "package_member_count": 74,
+      "rules": 23,
+      "source": "U_Adobe_Acrobat_Pro_DC_Continuous_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV3-signed.zip",
+      "source_sha256": "fff082bcafed02fb207a885987a61f4c2e08621e622ebdb58fcca9d4a5ea126d"
+    },
+    {
+      "archive_bytes": 105001,
+      "archive_sha256": "ae6bfcb846ca95da974f900bad96bc0566a644b46e10c46811a61c93d9160688",
+      "authoring_bytes": 341032,
+      "authoring_json_count": 80,
+      "authoring_tree_sha256": "f10290d9de9396c3249b39452097fbf19e26dec5a4d941ca20f042dd4fd37728",
+      "authoring_yaml_count": 80,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-adobe-acrob-fb59867e7a34",
+      "benchmark_version": {
+        "value": "002.005.013"
+      },
+      "package_digest": "79bcf61fac5e2cdf364a1c4b6c05a5d9d7f9d9b93eb3c327ecf3b951f44eeece",
+      "package_manifest_sha256": "79bcf61fac5e2cdf364a1c4b6c05a5d9d7f9d9b93eb3c327ecf3b951f44eeece",
+      "package_member_count": 83,
+      "rules": 26,
+      "source": "U_Adobe_Acrobat_Reader_DC_Continuous_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV13-signed.zip",
+      "source_sha256": "4de2dcf79dc3a68c4666194759efdb17e9a881c784ebcbad7530e3fda81bff53"
+    },
+    {
+      "archive_bytes": 718212,
+      "archive_sha256": "a6df02607571da2cee29a95bb1b87e075da30194bdc2756415dca77545955dd8",
+      "authoring_bytes": 2713505,
+      "authoring_json_count": 548,
+      "authoring_tree_sha256": "142724a6565421c88aec56eefb825a9080c5fd368c6770a69966f9c018483066",
+      "authoring_yaml_count": 548,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-amazon-linu-c11f2729989d",
+      "benchmark_version": {
+        "value": "001.003.002"
+      },
+      "package_digest": "f14bb3dc89957b886e151a3d5787af20c1871ebbe4696d347f6669cbd74b14d9",
+      "package_manifest_sha256": "f14bb3dc89957b886e151a3d5787af20c1871ebbe4696d347f6669cbd74b14d9",
+      "package_member_count": 551,
+      "rules": 186,
+      "source": "U_Amazon_Linux_2023_V1R3_STIG_SCAP_1-4_Benchmark-enhancedV2-signed.zip",
+      "source_sha256": "61ff261dab67cb48ca31d53b09fc3cb6b92a9f3b47740baabf81927d23eb35ce"
+    },
+    {
+      "archive_bytes": 771381,
+      "archive_sha256": "d544c733afdb333a0434742df4f21e586fc0de7c5e01294e6ccc3be45986c632",
+      "authoring_bytes": 2931249,
+      "authoring_json_count": 569,
+      "authoring_tree_sha256": "ec929ca9ec821c4c71a1752e4b92b0aa0d2bffafd312eda4a131bbcf8b8e7035",
+      "authoring_yaml_count": 569,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-can-ubuntu-1d22366d9944",
+      "benchmark_version": {
+        "value": "002.008.011"
+      },
+      "package_digest": "0c121e214b6b5f528fad13077cde5b3df3d97e68a4c469bb3a8e10e777b5d14e",
+      "package_manifest_sha256": "0c121e214b6b5f528fad13077cde5b3df3d97e68a4c469bb3a8e10e777b5d14e",
+      "package_member_count": 572,
+      "rules": 191,
+      "source": "U_CAN_Ubuntu_22-04_LTS_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV11-signed.zip",
+      "source_sha256": "0dd35a101f1a36c0d514778bdbbb7a41691d32f7ce8d836a9fd2333d5ea48d53"
+    },
+    {
+      "archive_bytes": 782457,
+      "archive_sha256": "131c4698325f721af6d60a2bad65dd2ba1903958556cee077f5b7184e8bb2420",
+      "authoring_bytes": 2980966,
+      "authoring_json_count": 578,
+      "authoring_tree_sha256": "4340eceb748d2f13fb562badd79760b8a60dab31f383ef0d458bb3dbc13df5c4",
+      "authoring_yaml_count": 578,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-can-ubuntu-20a127ba9acc",
+      "benchmark_version": {
+        "value": "001.006.008"
+      },
+      "package_digest": "9a5c375f7253e323602477968b8bc926d9646dd2702ccb6c3a64e0d70f43b054",
+      "package_manifest_sha256": "9a5c375f7253e323602477968b8bc926d9646dd2702ccb6c3a64e0d70f43b054",
+      "package_member_count": 581,
+      "rules": 195,
+      "source": "U_CAN_Ubuntu_24-04_LTS_V1R6_STIG_SCAP_1-4_Benchmark-enhancedV8-signed.zip",
+      "source_sha256": "9429eb85a8fd36f9b46360f1567a61c251a0a8016b5575d8e595536b41dbca42"
+    },
+    {
+      "archive_bytes": 672086,
+      "archive_sha256": "072acd8be41bf4d5e884be0618d590627b0e72f5b1d232c32d828de4ee83ff54",
+      "authoring_bytes": 2649731,
+      "authoring_json_count": 481,
+      "authoring_tree_sha256": "70571e31c0068c80e0652a84640c71c7d322aafde7e3bdd8fc5da6400ed16321",
+      "authoring_yaml_count": 481,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-can-ubuntu-94c8943db737",
+      "benchmark_version": {
+        "value": "002.012.017"
+      },
+      "package_digest": "c00dadc801f707623835f9cabe6cae31ffae9582797495227acc7ba657634c25",
+      "package_manifest_sha256": "c00dadc801f707623835f9cabe6cae31ffae9582797495227acc7ba657634c25",
+      "package_member_count": 484,
+      "rules": 174,
+      "source": "U_CAN_Ubuntu_18-04_LTS_V2R12_STIG_SCAP_1-4_Benchmark-enhancedV17-signed.zip",
+      "source_sha256": "7b5ebb608e75afbdc637eb3f6bdcc62a83d62404f6659a5b18ccc08cd20b9953"
+    },
+    {
+      "archive_bytes": 675687,
+      "archive_sha256": "ceece37801e4badf3b13f2e4f0336db9887215280927fd06ae776194cabb3f21",
+      "authoring_bytes": 2585470,
+      "authoring_json_count": 491,
+      "authoring_tree_sha256": "238c9b6181224ae047645bec766df6588a383987e8f93236a161fe4ef3604b12",
+      "authoring_yaml_count": 491,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-canonical-u-86a943677c02",
+      "benchmark_version": {
+        "value": "002.005.019"
+      },
+      "package_digest": "cfc702a28a09e65edf4d349a30140996439bc887c3a000212e13bc38436e13e5",
+      "package_manifest_sha256": "cfc702a28a09e65edf4d349a30140996439bc887c3a000212e13bc38436e13e5",
+      "package_member_count": 494,
+      "rules": 173,
+      "source": "U_CAN_Ubuntu_20-04_LTS_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV19-signed.zip",
+      "source_sha256": "f9bd992232599535b66fcbc26bd9063fcc992da871f353e0830651b3866aa682"
+    },
+    {
+      "archive_bytes": 164748,
+      "archive_sha256": "8ebbe247fc42127f5c6bb268fe3cad38e391a762fb2a063e0e7991991e35faa9",
+      "authoring_bytes": 629082,
+      "authoring_json_count": 121,
+      "authoring_tree_sha256": "5733882bdc55c56884db487b3bed935b43233c62cedd2a7c220b51ff993fac8b",
+      "authoring_yaml_count": 121,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-cisco-ios-x-8f804cd841c8",
+      "benchmark_version": {
+        "value": "003.005.019"
+      },
+      "package_digest": "a72b2a7a6e7861749b971c7d87f16b06783df2522f78d1a4567f6ac09e54c4bc",
+      "package_manifest_sha256": "a72b2a7a6e7861749b971c7d87f16b06783df2522f78d1a4567f6ac09e54c4bc",
+      "package_member_count": 124,
+      "rules": 41,
+      "source": "U_Cisco_IOS-XE_Router_NDM_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV19-signed.zip",
+      "source_sha256": "1686df77030ac399aeb3904997071ebfca6e9038bf25918f245e5d66ad81b222"
+    },
+    {
+      "archive_bytes": 314286,
+      "archive_sha256": "e15067bea69f9000a81f71170f3744c40c9dc4e67cc64c5d66be0cd677ec5886",
+      "authoring_bytes": 1245205,
+      "authoring_json_count": 203,
+      "authoring_tree_sha256": "8e3d1ef92244fa64296f6b647b80e2e8f8b19d9ae9e56539f24b21c0ac8a8e26",
+      "authoring_yaml_count": 203,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-cisco-ios-x-fc60dc0a57f0",
+      "benchmark_version": {
+        "value": "003.005.019"
+      },
+      "package_digest": "ff7a7c8953eb159275be3da96ea239e37e43b6feb5da72cca9ee1bccbdfdce66",
+      "package_manifest_sha256": "ff7a7c8953eb159275be3da96ea239e37e43b6feb5da72cca9ee1bccbdfdce66",
+      "package_member_count": 206,
+      "rules": 97,
+      "source": "U_Cisco_IOS-XE_Router_RTR_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV19-signed.zip",
+      "source_sha256": "bcd61cef33e1515739eee7a6302a62d9ea63e3ef8cb330e0db4a25f758d0aa99"
+    },
+    {
+      "archive_bytes": 174539,
+      "archive_sha256": "6f0d0849ec99fd795e0882e169c2387888b6982f2c0bc76a6a5d18e9a3351263",
+      "authoring_bytes": 580676,
+      "authoring_json_count": 139,
+      "authoring_tree_sha256": "f54b46d87b82b6ca4c65763c564a7111f642652472eeada7bd9a46c6f20577e3",
+      "authoring_yaml_count": 139,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-google-chro-ce47b15e6eae",
+      "benchmark_version": {
+        "value": "002.011.017"
+      },
+      "package_digest": "6361e496528024be1f267f0e9fd9b0042b1cfdf18d0ad6bb130708a03710186d",
+      "package_manifest_sha256": "6361e496528024be1f267f0e9fd9b0042b1cfdf18d0ad6bb130708a03710186d",
+      "package_member_count": 142,
+      "rules": 46,
+      "source": "U_Google_Chrome_V2R11_STIG_SCAP_1-4_Benchmark-enhancedV17-signed.zip",
+      "source_sha256": "2791fb4a3bc11f9d812f6087330710e96b6ec18114ea74673a22efb4e56dc124"
+    },
+    {
+      "archive_bytes": 256894,
+      "archive_sha256": "35333f7f8e4f6dcbad49e252f445bc7e3ede8f98dce3370af8798c7289fc47d6",
+      "authoring_bytes": 877073,
+      "authoring_json_count": 195,
+      "authoring_tree_sha256": "c6be0f6e77cda66d35068fde33207cd7f76b7932c083a3053533c49c810f8aaa",
+      "authoring_yaml_count": 195,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ie-11-stig-78bc468206b4",
+      "benchmark_version": {
+        "value": "002.009.018"
+      },
+      "package_digest": "eed3356fdf7628ac8d706b69a1888573ddff818e1d09666454a28b7769cde82f",
+      "package_manifest_sha256": "eed3356fdf7628ac8d706b69a1888573ddff818e1d09666454a28b7769cde82f",
+      "package_member_count": 198,
+      "rules": 64,
+      "source": "U_MS_IE11_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV18-signed.zip",
+      "source_sha256": "87d196bef65ee79617b0e47639058efbec669bb84c75ef048245c2960aac8a0e"
+    },
+    {
+      "archive_bytes": 322730,
+      "archive_sha256": "8a698c3b981a1c8ceaf9431c42dcf69c8cf1638231f61c25a602f3fa2e016682",
+      "authoring_bytes": 1110100,
+      "authoring_json_count": 249,
+      "authoring_tree_sha256": "ee9a14868eabdd28da89c29a283d500b79481b0628fa0611087e45dd229b4d2f",
+      "authoring_yaml_count": 249,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-kubernetes-f1ae0e5480c1",
+      "benchmark_version": {
+        "value": "002.005.009"
+      },
+      "package_digest": "4b573e3bc834129647d40f9959382eb1d5a1c8ae397febfb610307cf0e8cac23",
+      "package_manifest_sha256": "4b573e3bc834129647d40f9959382eb1d5a1c8ae397febfb610307cf0e8cac23",
+      "package_member_count": 252,
+      "rules": 92,
+      "source": "U_Kubernetes_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV9-signed.zip",
+      "source_sha256": "628d979f9f912106d2ff4de5bf627224b001afdd34130220fa5cc3af3de5b9f6"
+    },
+    {
+      "archive_bytes": 973895,
+      "archive_sha256": "4b5e1d2ada51236e0cf0162c61fd2e1a2fd423b38ba4e4ba0a6abb03c26aa8e3",
+      "authoring_bytes": 3343537,
+      "authoring_json_count": 766,
+      "authoring_tree_sha256": "0774969763019f0c7cca67fc93447c85c9af073993e388c131fefd8605505afe",
+      "authoring_yaml_count": 766,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-microsoft-w-abdd950cc96b",
+      "benchmark_version": {
+        "value": "002.011.019"
+      },
+      "package_digest": "f9dbf20f4761f5ff928428ad636d0e18f5cc5d7b7fc6801155e576a3eb0308ad",
+      "package_manifest_sha256": "f9dbf20f4761f5ff928428ad636d0e18f5cc5d7b7fc6801155e576a3eb0308ad",
+      "package_member_count": 769,
+      "rules": 256,
+      "source": "U_MS_Windows_11_V2R11_STIG_SCAP_1-4_Benchmark-enhancedV19-signed.zip",
+      "source_sha256": "c454948860e4f3235341c5571fdf4418b1afa836ec3f35dd8e7ff3a822e8e415"
+    },
+    {
+      "archive_bytes": 130042,
+      "archive_sha256": "d5eb73f69b72d726cc41d7e50de24070a8e1394507e37b872b90345b3d91759d",
+      "authoring_bytes": 450049,
+      "authoring_json_count": 101,
+      "authoring_tree_sha256": "3eba99fcf2d9ab8190f2eefe51691c8223d56e9cafae0a2df6cb3725fe961b72",
+      "authoring_yaml_count": 101,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-moz-firefox-4f40853fd744",
+      "benchmark_version": {
+        "value": "006.009.014"
+      },
+      "package_digest": "fa48a35e1c8c63a36daf32700408091f514a17aeafef285c32e381f5f4f2ceb0",
+      "package_manifest_sha256": "fa48a35e1c8c63a36daf32700408091f514a17aeafef285c32e381f5f4f2ceb0",
+      "package_member_count": 104,
+      "rules": 33,
+      "source": "U_MOZ_Firefox_Windows_V6R9_STIG_SCAP_1-4_Benchmark-enhancedV14-signed.zip",
+      "source_sha256": "a564a936d8f2f159afb3baa758615597888322516288c029c1fd87bef37de57a"
+    },
+    {
+      "archive_bytes": 140703,
+      "archive_sha256": "92c69fd72a8558857ee9b10eea8dcceef066411356d2cb51239e924a18533e56",
+      "authoring_bytes": 555978,
+      "authoring_json_count": 99,
+      "authoring_tree_sha256": "510f3124b078643216527a0a416bd36705014a92b773693f5654a137defc55b2",
+      "authoring_yaml_count": 99,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-moz-firefox-fd3c9875621c",
+      "benchmark_version": {
+        "value": "006.008.013"
+      },
+      "package_digest": "a4b6003c1588367ab30bfef2607e58480c2c88d0ec2aa6ce0dff583df92d1860",
+      "package_manifest_sha256": "a4b6003c1588367ab30bfef2607e58480c2c88d0ec2aa6ce0dff583df92d1860",
+      "package_member_count": 102,
+      "rules": 33,
+      "source": "U_MOZ_Firefox_Linux_V6R8_STIG_SCAP_1-4_Benchmark-enhancedV13-signed.zip",
+      "source_sha256": "5dab726002d79b6644ce2a56c98a2ef9fa560619a88e3c0d07a91ee22b2e651a"
+    },
+    {
+      "archive_bytes": 267093,
+      "archive_sha256": "5241599b0634d77c9dda5dc32303349483b71838577cc35efac475444a183c87",
+      "authoring_bytes": 926046,
+      "authoring_json_count": 204,
+      "authoring_tree_sha256": "b77a7e900ef4aa378fbd836618d18d9d6337479abc178afa5791742827c77d3d",
+      "authoring_yaml_count": 204,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ms-defender-2e4b207ab213",
+      "benchmark_version": {
+        "value": "002.010.016"
+      },
+      "package_digest": "dac55da007efaace0b268f3a81e7e8f22922874009b3b56b4a839b2c9f4b71bf",
+      "package_manifest_sha256": "dac55da007efaace0b268f3a81e7e8f22922874009b3b56b4a839b2c9f4b71bf",
+      "package_member_count": 207,
+      "rules": 67,
+      "source": "U_MS_Defender_Antivirus_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV16-signed.zip",
+      "source_sha256": "10cb286cb67a31cf0bac0aefbf58eb47d1a938f21909b35c7fb0ca317bdca515"
+    },
+    {
+      "archive_bytes": 64665,
+      "archive_sha256": "3571615bb600ab9b708365cb6e25ad53650dc280f7605f931c178787031fa86c",
+      "authoring_bytes": 250273,
+      "authoring_json_count": 39,
+      "authoring_tree_sha256": "ee9e203f505e48e5050ed00c7a9fab0397076eb83e17110d16a311c7abae3fbe",
+      "authoring_yaml_count": 39,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ms-dot-net-0af5080bc8a2",
+      "benchmark_version": {
+        "value": "002.008.016"
+      },
+      "package_digest": "d3271bf2d8c689e041d9b0f40d81273768e5017feb4062eb55800f6d1cc72e61",
+      "package_manifest_sha256": "d3271bf2d8c689e041d9b0f40d81273768e5017feb4062eb55800f6d1cc72e61",
+      "package_member_count": 42,
+      "rules": 13,
+      "source": "U_MS_DotNet_Framework_4-0_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV16-signed.zip",
+      "source_sha256": "95c0eedf557fbfe0c536e0bbfb0bbf0fbfbf18cb45156e66c4e3f1d3e274be6b"
+    },
+    {
+      "archive_bytes": 219350,
+      "archive_sha256": "40f1c9571844175e0493dc726737cb181b764eef19d2ac4192a51762876bd369",
+      "authoring_bytes": 698559,
+      "authoring_json_count": 181,
+      "authoring_tree_sha256": "324238fb881c9ed70ccc76d3e8038c415bd59fa2e170f7d05cb528640a22b170",
+      "authoring_yaml_count": 181,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ms-edge-sti-45415d290393",
+      "benchmark_version": {
+        "value": "002.005.017"
+      },
+      "package_digest": "cfae16032ee3670f4742d325c722ce811c98200d994fce9c6992963ea4496764",
+      "package_manifest_sha256": "cfae16032ee3670f4742d325c722ce811c98200d994fce9c6992963ea4496764",
+      "package_member_count": 184,
+      "rules": 61,
+      "source": "U_MS_Edge_V2R5_STIG_SCAP_1-4_Benchmark-enhancedV17-signed.zip",
+      "source_sha256": "4c2e3e29d1b116c6531d341eff9eeaa7ac59c9e1b455cc5a0ba499aa1ec068b0"
+    },
+    {
+      "archive_bytes": 597884,
+      "archive_sha256": "0967ec7ce6580c2a5077b14cce1331f3d68684d0234609f33857384c68ca67d7",
+      "authoring_bytes": 2819913,
+      "authoring_json_count": 428,
+      "authoring_tree_sha256": "751f03794a07e2610d0ee8fe5c86ad5834d7955c4410e8988bd499e28b02f2be",
+      "authoring_yaml_count": 428,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ms-office-3-0a11b9fe2295",
+      "benchmark_version": {
+        "value": "003.008.012"
+      },
+      "package_digest": "888f188ab5d49c0360acc4226eebf9667fe03b171e926f31bd46784bd8217fee",
+      "package_manifest_sha256": "888f188ab5d49c0360acc4226eebf9667fe03b171e926f31bd46784bd8217fee",
+      "package_member_count": 431,
+      "rules": 139,
+      "source": "U_MS_Office_365_ProPlus_V3R8_STIG_SCAP_1-4_Benchmark-enhancedV12-signed.zip",
+      "source_sha256": "64fb8e272d52bd1e3da3a5292bf326a43a81b9e693234829c13649b765ba7cf9"
+    },
+    {
+      "archive_bytes": 1067907,
+      "archive_sha256": "a7ec18eb5baaeac69b4623c9fb4be2c724d95abdc87001ba7c9ddedf893573b4",
+      "authoring_bytes": 3837666,
+      "authoring_json_count": 808,
+      "authoring_tree_sha256": "ebf73a0761b7505a900aad0fa624b7d9b9c5186e900ed8c220a43ffad865514f",
+      "authoring_yaml_count": 808,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ms-windows-712ee0d4e1f7",
+      "benchmark_version": {
+        "value": "002.011.020"
+      },
+      "package_digest": "443cd7f49142ecb654ecfc7979300bceecbdbbcffe5c474099f79cb1c825a4d4",
+      "package_manifest_sha256": "443cd7f49142ecb654ecfc7979300bceecbdbbcffe5c474099f79cb1c825a4d4",
+      "package_member_count": 811,
+      "rules": 275,
+      "source": "U_MS_Windows_Server_2022_V2R11_STIG_SCAP_1-4_Benchmark-enhancedV20-signed.zip",
+      "source_sha256": "e080cda76ff8278fc82f1fd09be670e935c4729048bbb467ba748d65a8b6570d"
+    },
+    {
+      "archive_bytes": 912095,
+      "archive_sha256": "6884aa00ae5df9f8a035e7d0032128946f873aabed236b7438f33cb3dac217d2",
+      "authoring_bytes": 3164949,
+      "authoring_json_count": 714,
+      "authoring_tree_sha256": "0e62243cd1a35ca1b17a8c42963d08196b9cd3b2d96ee94e1677566a6244b494",
+      "authoring_yaml_count": 714,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ms-windows-8e73cc213abf",
+      "benchmark_version": {
+        "value": "003.007.018"
+      },
+      "package_digest": "b8c23ab28d8c03eaa8ba9d0c3f2e4c3e1902a3461c50cd719c52e5befdd2ee5f",
+      "package_manifest_sha256": "b8c23ab28d8c03eaa8ba9d0c3f2e4c3e1902a3461c50cd719c52e5befdd2ee5f",
+      "package_member_count": 717,
+      "rules": 238,
+      "source": "U_MS_Windows_10_V3R7_STIG_SCAP_1-4_Benchmark-enhancedV18-signed.zip",
+      "source_sha256": "7a713a3ca8f20146006c2d39ad9e28bb33b32fae7218ec8a2a33a2755b1bbf10"
+    },
+    {
+      "archive_bytes": 1123197,
+      "archive_sha256": "d7d4ef1c0e49a9087875b7bc7bbc48855379acc06eb1295884f6f6ab78d4bc75",
+      "authoring_bytes": 4048440,
+      "authoring_json_count": 848,
+      "authoring_tree_sha256": "6f85e9d65892a1f6b08b7324eb76ec4f5b6176af6d94a9e6b9d9ea057b30dfae",
+      "authoring_yaml_count": 848,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-ms-windows-e0b6c016d719",
+      "benchmark_version": {
+        "value": "001.002.002"
+      },
+      "package_digest": "ce4b4ddb01241f4c96dc8bdaec75382e3fa6ce4e67187535769c5156ef1cabdd",
+      "package_manifest_sha256": "ce4b4ddb01241f4c96dc8bdaec75382e3fa6ce4e67187535769c5156ef1cabdd",
+      "package_member_count": 851,
+      "rules": 289,
+      "source": "U_MS_Windows_Server_2025_V1R2_STIG_SCAP_1-4_Benchmark-enhancedV2-signed.zip",
+      "source_sha256": "d168f9728ece7e32747b6906c715bbc9d337dc2536ec30cf53567673b16a0a8d"
+    },
+    {
+      "archive_bytes": 869598,
+      "archive_sha256": "1ce89cca09c07d976f661be97f8cbe52eb8388d64062c48ec85e2b6378c341f2",
+      "authoring_bytes": 3661890,
+      "authoring_json_count": 622,
+      "authoring_tree_sha256": "83b2ab81f76bb40384ee0433f906a5b31068e0514ca22dfdf70105c40242085e",
+      "authoring_yaml_count": 622,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-oracle-linu-363337f38248",
+      "benchmark_version": {
+        "value": "003.003.017"
+      },
+      "package_digest": "130d83df95e3cb2e8ded2f8de13f54559b8a30fdd6ba32f74a8f8b13eb440423",
+      "package_manifest_sha256": "130d83df95e3cb2e8ded2f8de13f54559b8a30fdd6ba32f74a8f8b13eb440423",
+      "package_member_count": 625,
+      "rules": 230,
+      "source": "U_Oracle_Linux_7_V3R3_STIG_SCAP_1-4_Benchmark-enhancedV17-signed.zip",
+      "source_sha256": "90286c4fef792ea90112c88abac147fa0a76e75d168197a549c6222a79b5ce9f"
+    },
+    {
+      "archive_bytes": 1670468,
+      "archive_sha256": "519136b16a302e281c6eed5b8cb1b210d653fa2d59b2ab60ceca3b75a4c769f4",
+      "authoring_bytes": 5930806,
+      "authoring_json_count": 1306,
+      "authoring_tree_sha256": "f8314c0656f205aef52049dfb86c88ba15485d21d8079e459ff2e6889d03ff78",
+      "authoring_yaml_count": 1306,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-oracle-linu-844204be1441",
+      "benchmark_version": {
+        "value": "001.005.006"
+      },
+      "package_digest": "b40ac5e569ee5d197f6084dfd3e79deb84a2750aec410cbe871ba4c9eac16426",
+      "package_manifest_sha256": "b40ac5e569ee5d197f6084dfd3e79deb84a2750aec410cbe871ba4c9eac16426",
+      "package_member_count": 1309,
+      "rules": 444,
+      "source": "U_Oracle_Linux_9_V1R5_STIG_SCAP_1-4_Benchmark-enhancedV6-signed.zip",
+      "source_sha256": "20aff85f379f0e0125aa8793d37b18d18453c24e29493709821934e9093ba3fc"
+    },
+    {
+      "archive_bytes": 1490133,
+      "archive_sha256": "993ca017fb2570965e7664390fdbc294d08bc61e982f854a0c2f318e4310a4f1",
+      "authoring_bytes": 5457734,
+      "authoring_json_count": 1106,
+      "authoring_tree_sha256": "d42db42a28bd321ba8cca2ab39bd9c78285dd269f1f188ab36b9592301fd4731",
+      "authoring_yaml_count": 1106,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-oracle-linu-e15f8d184d99",
+      "benchmark_version": {
+        "value": "002.010.020"
+      },
+      "package_digest": "dd95e7909842f10e75913a1e96747a4df358c9756fb79f2b97e0145a4281b59f",
+      "package_manifest_sha256": "dd95e7909842f10e75913a1e96747a4df358c9756fb79f2b97e0145a4281b59f",
+      "package_member_count": 1109,
+      "rules": 378,
+      "source": "U_Oracle_Linux_8_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV20-signed.zip",
+      "source_sha256": "31ae6bb6d37920e2fac7451ff116719f87072132c1499a4af5c4def9c6b02d96"
+    },
+    {
+      "archive_bytes": 1655646,
+      "archive_sha256": "419cc535dc31051a972c25b8b5c4458ae8c978481603e283c150f8fa16071b4f",
+      "authoring_bytes": 5986374,
+      "authoring_json_count": 1274,
+      "authoring_tree_sha256": "9d9cd7249443d83d690c27b3feb714c83a247a4e7ed9b3f9df4702cfe284e6ba",
+      "authoring_yaml_count": 1274,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-rhel-10-sti-2096912741d7",
+      "benchmark_version": {
+        "value": "001.001.001"
+      },
+      "package_digest": "752c9f74ccf77edb2f56a20cd945c3fc3380739be7fac0eeb3f6cdd790e5b0ed",
+      "package_manifest_sha256": "752c9f74ccf77edb2f56a20cd945c3fc3380739be7fac0eeb3f6cdd790e5b0ed",
+      "package_member_count": 1277,
+      "rules": 428,
+      "source": "U_RHEL_10_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV1-signed.zip",
+      "source_sha256": "abe37d57db4b6e0749c023471f072932faf8858836e4f43f5d9061d7d20598fd"
+    },
+    {
+      "archive_bytes": 890271,
+      "archive_sha256": "475fdc483daa26b1d039d972c21499aa3be28166ecb3bacf5861ec9636d915aa",
+      "authoring_bytes": 3742937,
+      "authoring_json_count": 636,
+      "authoring_tree_sha256": "dabdb0daa02637d2ce7e8a71f649b262f070f981ccfb995e44763a3714b5da41",
+      "authoring_yaml_count": 636,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-rhel-7-stig-2d7943a30bfe",
+      "benchmark_version": {
+        "value": "003.015.020"
+      },
+      "package_digest": "3005b3fe0478630945093bcb07f1c4d2a2b092b710dc06705ed059316fd1da12",
+      "package_manifest_sha256": "3005b3fe0478630945093bcb07f1c4d2a2b092b710dc06705ed059316fd1da12",
+      "package_member_count": 639,
+      "rules": 230,
+      "source": "U_RHEL_7_V3R15_STIG_SCAP_1-4_Benchmark-enhancedV20-signed.zip",
+      "source_sha256": "37e03bf4caef281f6e542f7a476b90677f93fd792b6dd93ddde317ffbd86962d"
+    },
+    {
+      "archive_bytes": 1471369,
+      "archive_sha256": "1d90ce35b7e99d7094ed2cdab8f36c4559a7ba91c3f69b0110f5a9be03ceebea",
+      "authoring_bytes": 5420637,
+      "authoring_json_count": 1087,
+      "authoring_tree_sha256": "95707f38ef6a8e0bab1f8446c0a987b00e0d531892f5c2b5af6bfaa31362a03f",
+      "authoring_yaml_count": 1087,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-rhel-8-stig-0a1a9113ce5c",
+      "benchmark_version": {
+        "value": "002.009.023"
+      },
+      "package_digest": "440b38db788ef145fcbe643363c4a6c658b41f96d14f1718d21c8489efec311d",
+      "package_manifest_sha256": "440b38db788ef145fcbe643363c4a6c658b41f96d14f1718d21c8489efec311d",
+      "package_member_count": 1090,
+      "rules": 364,
+      "source": "U_RHEL_8_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV23-signed.zip",
+      "source_sha256": "5a3b0268c85b85b56152757fb51adccb7bd53820b20484423b2c09eca8a3ae17"
+    },
+    {
+      "archive_bytes": 1694686,
+      "archive_sha256": "4f9b4e0c11a1ede45210a0101e7aa1e8aedd515140e967f9320a5a031c035393",
+      "authoring_bytes": 6083976,
+      "authoring_json_count": 1309,
+      "authoring_tree_sha256": "9bcf11d47f81e2afe579f32035892a04264e64a2516b088a913313078630321f",
+      "authoring_yaml_count": 1309,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-rhel-9-stig-7cfa8474b08e",
+      "benchmark_version": {
+        "value": "002.010.014"
+      },
+      "package_digest": "47c0b24ea87e7a95951ef55e8139626d297813fb09a496b3a69f065216c1ceb7",
+      "package_manifest_sha256": "47c0b24ea87e7a95951ef55e8139626d297813fb09a496b3a69f065216c1ceb7",
+      "package_member_count": 1312,
+      "rules": 439,
+      "source": "U_RHEL_9_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV14-signed.zip",
+      "source_sha256": "dbd705aeed64cbec5ced4594da5a1a9dbd180f719018dd59e07fa2061c897c85"
+    },
+    {
+      "archive_bytes": 761220,
+      "archive_sha256": "e42937cac9adad8a9d6f1ad3f6f280df8a5559635af8e09edf23823ea3d8e356",
+      "authoring_bytes": 2968179,
+      "authoring_json_count": 545,
+      "authoring_tree_sha256": "70752800157362e8a9b0116282695b5f1f134c83f124216e55433bafd90c3e07",
+      "authoring_yaml_count": 545,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-sles-12-sti-87056339aa8e",
+      "benchmark_version": {
+        "value": "003.005.018"
+      },
+      "package_digest": "1cfbf86d4b90625b58426ee2dac1029301cd39ffab1afcb5711ca20eafd3dbf5",
+      "package_manifest_sha256": "1cfbf86d4b90625b58426ee2dac1029301cd39ffab1afcb5711ca20eafd3dbf5",
+      "package_member_count": 548,
+      "rules": 210,
+      "source": "U_SLES_12_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV18-signed.zip",
+      "source_sha256": "089b6af035b13264d2b958ffea49e3546f65e271d38b59ae8cf0218bbdaeefc3"
+    },
+    {
+      "archive_bytes": 797202,
+      "archive_sha256": "3ad15a087e972614f963f500bdb214c9ff20e9583b3fba5a3b48c3ff9d7da76a",
+      "authoring_bytes": 3012955,
+      "authoring_json_count": 583,
+      "authoring_tree_sha256": "669c4e6691f732b2ea355edf03baeacafb8433286abcda51360c21dbbdc64a38",
+      "authoring_yaml_count": 583,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-sles-15-sti-657df8326c6f",
+      "benchmark_version": {
+        "value": "002.010.020"
+      },
+      "package_digest": "5ea8bd65445611ff47095e6429656958de78188018497cac143dab028c7c69d1",
+      "package_manifest_sha256": "5ea8bd65445611ff47095e6429656958de78188018497cac143dab028c7c69d1",
+      "package_member_count": 586,
+      "rules": 220,
+      "source": "U_SLES_15_V2R10_STIG_SCAP_1-4_Benchmark-enhancedV20-signed.zip",
+      "source_sha256": "9e7fa2c25f080dd4dabd71da1b8a5ec2163832b06557abfdf73537b5a474abac"
+    },
+    {
+      "archive_bytes": 757885,
+      "archive_sha256": "f4f7ccb83f454b92097f2bf3e5736018fe0a27eb3c6be500b125353ff8f94414",
+      "authoring_bytes": 2862309,
+      "authoring_json_count": 574,
+      "authoring_tree_sha256": "c40751f6f04bcec2408d0c2bca6a2fc9af38ec3593385abaab9bae01943bac6a",
+      "authoring_yaml_count": 574,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-solaris-11-76a620867fc8",
+      "benchmark_version": {
+        "value": "003.006.019"
+      },
+      "package_digest": "855a67b3aff4af388581943e307c9639bb6e616db52b1d70851ab4bce06a18e8",
+      "package_manifest_sha256": "855a67b3aff4af388581943e307c9639bb6e616db52b1d70851ab4bce06a18e8",
+      "package_member_count": 577,
+      "rules": 215,
+      "source": "U_SOL_11_SPARC_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV19-signed.zip",
+      "source_sha256": "ab88ea1f6c603f97c94e5beb51be63c494f39566135e82a585bf11a9fc4f3990"
+    },
+    {
+      "archive_bytes": 755312,
+      "archive_sha256": "30749ab0b14713d62f8b1f6735145cdac95ebeb1d26ccd2d6586621fa59aa35c",
+      "authoring_bytes": 2860603,
+      "authoring_json_count": 572,
+      "authoring_tree_sha256": "11e73f2044fcfe76c602a915b52559b6784677da0b77a8741cbc55f34c11ed11",
+      "authoring_yaml_count": 572,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-solaris-11-baac8e077e09",
+      "benchmark_version": {
+        "value": "003.006.019"
+      },
+      "package_digest": "053d18467bb3cfe8af00ebde60e673f328d355d35008a5bf44a8986ef26b2746",
+      "package_manifest_sha256": "053d18467bb3cfe8af00ebde60e673f328d355d35008a5bf44a8986ef26b2746",
+      "package_member_count": 575,
+      "rules": 214,
+      "source": "U_SOL_11_X86_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV19-signed.zip",
+      "source_sha256": "f24119a82be2b64b65261e0f3a0ce00ae734c11f3c76daf04a76e98e704ed350"
+    },
+    {
+      "archive_bytes": 880917,
+      "archive_sha256": "6d0935b3d228f6b0a44a255ef0207d2f14bd4e085c28325ce3009b99a83363e4",
+      "authoring_bytes": 3256891,
+      "authoring_json_count": 659,
+      "authoring_tree_sha256": "2405cf8dc20e5ced6ab398355e83f5f81d50c48c4a52c0da0edccc938259ed86",
+      "authoring_yaml_count": 659,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-toss-4-stig-4dcd3e40988a",
+      "benchmark_version": {
+        "value": "002.008.009"
+      },
+      "package_digest": "21f4c65d0ca07d9be2ba4052cbe74baa58222abf516c02f1288ace87c96479ad",
+      "package_manifest_sha256": "21f4c65d0ca07d9be2ba4052cbe74baa58222abf516c02f1288ace87c96479ad",
+      "package_member_count": 662,
+      "rules": 226,
+      "source": "U_TOSS_4_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV9-signed.zip",
+      "source_sha256": "7f5d352bcac2a883e8146fbfd58c574a6b4b44ee6c4f3a87ecea5d99a82f4133"
+    },
+    {
+      "archive_bytes": 743603,
+      "archive_sha256": "a987e85e937cd56a605017d5177daf8b12d407db00be1c9aa6e2988d0964ec99",
+      "authoring_bytes": 2890804,
+      "authoring_json_count": 538,
+      "authoring_tree_sha256": "6b66f6c63de2b7d8ccd0d4600e2ce407ec123d33da8e7e238809de8cce31d539",
+      "authoring_yaml_count": 538,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-windows-201-1f2c9bdb776e",
+      "benchmark_version": {
+        "value": "003.006.014"
+      },
+      "package_digest": "95fdc1a5ea9b49a94c8941c44bc1c8ced14aa5c11fb7c6704411f55d50bd9643",
+      "package_manifest_sha256": "95fdc1a5ea9b49a94c8941c44bc1c8ced14aa5c11fb7c6704411f55d50bd9643",
+      "package_member_count": 541,
+      "rules": 210,
+      "source": "U_MS_Windows_2012_and_2012_R2_DC_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV14-signed.zip",
+      "source_sha256": "387bb5eb97212d1c1066386773ff587252184a4c3bd53e8db7718d72a8d27837"
+    },
+    {
+      "archive_bytes": 611372,
+      "archive_sha256": "6d85f05c14de22545d85e0f49f80d7a2f4ae3476a052d6ad63cdcd097ad75ac3",
+      "authoring_bytes": 2306064,
+      "authoring_json_count": 453,
+      "authoring_tree_sha256": "8ed56fc11bc2114a702152537230f6acef5767024e24c0abe9cda9df98515558",
+      "authoring_yaml_count": 453,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-windows-201-45d70580eae4",
+      "benchmark_version": {
+        "value": "003.006.014"
+      },
+      "package_digest": "7e33284fa821c2d124d3d17c2654cdc4e174b23189360b8173f3bd88721dee29",
+      "package_manifest_sha256": "7e33284fa821c2d124d3d17c2654cdc4e174b23189360b8173f3bd88721dee29",
+      "package_member_count": 456,
+      "rules": 177,
+      "source": "U_MS_Windows_2012_and_2012_R2_MS_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV14-signed.zip",
+      "source_sha256": "a0cfdf21c0519c8330d00a2758e22f9b4089c3e974844351957c20eaf3da157a"
+    },
+    {
+      "archive_bytes": 10411,
+      "archive_sha256": "c32282622cb3c794cf6ce8cae49056f5cfe8d22f279d2c921eeaefd065e8f33d",
+      "authoring_bytes": 29516,
+      "authoring_json_count": 5,
+      "authoring_tree_sha256": "106609fec32d732e279177cfaa504ca870cfa65839f13a2a0a40769d34027732",
+      "authoring_yaml_count": 5,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-windows-fir-b50526a2b4da",
+      "benchmark_version": {
+        "value": "002.003.015"
+      },
+      "package_digest": "fa943564dd5305d90b6f71281530a1ef4ae32dcba60556bcce6d342bb3413cf3",
+      "package_manifest_sha256": "fa943564dd5305d90b6f71281530a1ef4ae32dcba60556bcce6d342bb3413cf3",
+      "package_member_count": 8,
+      "rules": 1,
+      "source": "U_MS_Windows_Defender_Firewall_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV15-signed.zip",
+      "source_sha256": "4196f4640e08f45d9a39e850a5ba4a14564cc5bb865b4ff7e45b0b8eb0fba0f1"
+    },
+    {
+      "archive_bytes": 1086830,
+      "archive_sha256": "8d7def307bcc644ccb4b52fab4394123db5e7eafe8f57dad9bb48bb2910dc8d2",
+      "authoring_bytes": 3937242,
+      "authoring_json_count": 821,
+      "authoring_tree_sha256": "123ddf01e7265ab4ee47cafb0c7f48eb51a0334c5f7e8df01188d588ef25284c",
+      "authoring_yaml_count": 821,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-windows-ser-92e89b91d36a",
+      "benchmark_version": {
+        "value": "003.009.020"
+      },
+      "package_digest": "f078e0faecd19e39a47db6c14e545ae8dd9f357cea031604f4911f4476c99496",
+      "package_manifest_sha256": "f078e0faecd19e39a47db6c14e545ae8dd9f357cea031604f4911f4476c99496",
+      "package_member_count": 824,
+      "rules": 280,
+      "source": "U_MS_Windows_Server_2019_V3R9_STIG_SCAP_1-4_Benchmark-enhancedV20-signed.zip",
+      "source_sha256": "890afa43372b0fc074c02f04aeb4fa575c37a8d27cf837eddbac207c77444993"
+    },
+    {
+      "archive_bytes": 774855,
+      "archive_sha256": "7d665b7f98f6964bebd42294dbdef26558db070d936ca5f59bf2e86fb274e975",
+      "authoring_bytes": 2914408,
+      "authoring_json_count": 570,
+      "authoring_tree_sha256": "f19433131874c6e08ab8cba3c618f634abaf8398ee76b7193797fc7f2b16c70e",
+      "authoring_yaml_count": 570,
+      "benchmark_id": "benchmark-xccdf-mil-disa-stig-benchmark-windows-ser-b6143b1f65fc",
+      "benchmark_version": {
+        "value": "002.008.020"
+      },
+      "package_digest": "b264b5cf41dfd88a18d367804198a66656bf03e088aa53f184e5fe711576e060",
+      "package_manifest_sha256": "b264b5cf41dfd88a18d367804198a66656bf03e088aa53f184e5fe711576e060",
+      "package_member_count": 573,
+      "rules": 196,
+      "source": "U_MS_Windows_Server_2016_V2R8_STIG_SCAP_1-4_Benchmark-enhancedV20-signed.zip",
+      "source_sha256": "75d77f12146becbaa0173dc078b15cd6a3a396e131e87f62938b9674fc5e4b89"
+    },
+    {
+      "archive_bytes": 60767,
+      "archive_sha256": "af4a4391c3aa2e37ed2064ea9e697327aa01246ada0c1cf2e46b5856d36ae6d9",
+      "authoring_bytes": 254167,
+      "authoring_json_count": 40,
+      "authoring_tree_sha256": "e3591c159beb563c01e1ebdb75e5139dbecca758419506af2c609aa6c499fb0a",
+      "authoring_yaml_count": 40,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-019a0f62e60d",
+      "benchmark_version": {
+        "value": "001.001.003"
+      },
+      "package_digest": "22e4ba572ac5dbfd4e709727f86d49d27a07583a36f1141f290b416815b396be",
+      "package_manifest_sha256": "22e4ba572ac5dbfd4e709727f86d49d27a07583a36f1141f290b416815b396be",
+      "package_member_count": 43,
+      "rules": 16,
+      "source": "U_Apache_Server_2-4_Windows_Site_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV3-signed.zip",
+      "source_sha256": "45f027f1a2a438e60b09e7e300e3c63c86faec42b949708d256b81da504ad83e"
+    },
+    {
+      "archive_bytes": 34154,
+      "archive_sha256": "d8b2225d589549b359f0936f82b5ba7a361bca03b7a21abd9da800a439b0eafc",
+      "authoring_bytes": 115344,
+      "authoring_json_count": 22,
+      "authoring_tree_sha256": "dbe30cee5f50b5ca7cef4e0311f20677a1f52371cbe7243aaeb92384482a4d4d",
+      "authoring_yaml_count": 22,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-0e10545cfe2e",
+      "benchmark_version": {
+        "value": "003.002.003"
+      },
+      "package_digest": "22aa46946c33734317e262727ee7a68812b3d3e84fa2a0c1cc001242e84b82fb",
+      "package_manifest_sha256": "22aa46946c33734317e262727ee7a68812b3d3e84fa2a0c1cc001242e84b82fb",
+      "package_member_count": 25,
+      "rules": 7,
+      "source": "U_Active_Directory_Forest_V3R2_STIG_SCAP_1-4_Benchmark-enhancedV3-signed.zip",
+      "source_sha256": "7ca6645b7a2683a23aa74a1db49cb96a80800c18763350cbb617609dcc4ba3af"
+    },
+    {
+      "archive_bytes": 165406,
+      "archive_sha256": "52bb38f3a6e86b296517b22112009cfe42531932655e610407425fae9152927c",
+      "authoring_bytes": 627521,
+      "authoring_json_count": 121,
+      "authoring_tree_sha256": "3f15c4cb0cffc1f65fca81d53d3398c3bc93addde0cc81270c9349c22b7dbc2e",
+      "authoring_yaml_count": 121,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-10e4de636ec3",
+      "benchmark_version": {
+        "value": "003.005.007"
+      },
+      "package_digest": "7fb5fedf1d961b169d1ae1621ca1b406fa4faf2b678d2e7b45d52d43cbac4d94",
+      "package_manifest_sha256": "7fb5fedf1d961b169d1ae1621ca1b406fa4faf2b678d2e7b45d52d43cbac4d94",
+      "package_member_count": 124,
+      "rules": 41,
+      "source": "U_Cisco_IOS-XE_Switch_NDM_V3R5_STIG_SCAP_1-4_Benchmark-enhancedV7-signed.zip",
+      "source_sha256": "988b04532f93044d828bcc2f85472d27423b36071c2bbec560fa938a704ab5e9"
+    },
+    {
+      "archive_bytes": 177209,
+      "archive_sha256": "72229f65a09b0dfa594cb4974a2fc41db6fa3b91c228aed31db0bf9516c5bd56",
+      "authoring_bytes": 654782,
+      "authoring_json_count": 126,
+      "authoring_tree_sha256": "6bfb2d93bbb9a135bd7bdae77f2d8033cf2a1b33df0f906362447f9588032223",
+      "authoring_yaml_count": 126,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-1fcd91eba9ca",
+      "benchmark_version": {
+        "value": "002.014.020"
+      },
+      "package_digest": "6242f5f37cbc76e0adb3a46c6e6ebdf696c564e4ba17367d053725658132b731",
+      "package_manifest_sha256": "6242f5f37cbc76e0adb3a46c6e6ebdf696c564e4ba17367d053725658132b731",
+      "package_member_count": 129,
+      "rules": 41,
+      "source": "U_MS_IIS_10-0_Site_V2R14_STIG_SCAP_1-4_Benchmark-enhancedV20-signed.zip",
+      "source_sha256": "7851adc45a597119b8ec34456412033baf0209f1719cb70442fb0929f242190d"
+    },
+    {
+      "archive_bytes": 67859,
+      "archive_sha256": "2e7aa7fbc9ce8bd4feda1aa498e672f8a0c4bee35dc6650ae06cfde4a27979d2",
+      "authoring_bytes": 319956,
+      "authoring_json_count": 41,
+      "authoring_tree_sha256": "d54d30dd3e7b8a302f9d6464de7172706f8007f1eaf3e837d121834223d740a2",
+      "authoring_yaml_count": 41,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-238068c4ca1c",
+      "benchmark_version": {
+        "value": "001.001.003"
+      },
+      "package_digest": "310e7a9b141bc6ca2c9cd5c3715f78f71cf44a84305f56618b42b29df07869ed",
+      "package_manifest_sha256": "310e7a9b141bc6ca2c9cd5c3715f78f71cf44a84305f56618b42b29df07869ed",
+      "package_member_count": 44,
+      "rules": 16,
+      "source": "U_Apache_Server_2-4_UNIX_Site_V2R6_STIG_SCAP_1-4_Benchmark-enhancedV3-signed.zip",
+      "source_sha256": "f4f2f59ec1bbb0024c75edc45d33af2ae3eae6f1a5e5fa4c1993514e821396f2"
+    },
+    {
+      "archive_bytes": 139282,
+      "archive_sha256": "2c1eb6c8631857381268710060b6f50bdbdbb2c3909fa0493d44b0d5027c1b62",
+      "authoring_bytes": 538492,
+      "authoring_json_count": 88,
+      "authoring_tree_sha256": "fd77ddfd14586f87abe29b93a5098c0e105a81b385b019cde53ce628fc8204c7",
+      "authoring_yaml_count": 88,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-375bc36b0dd8",
+      "benchmark_version": {
+        "value": "001.001.001.002"
+      },
+      "package_digest": "9ea3731932728221fc7daa925bd9600149009312c3691157390b603f3bc81efc",
+      "package_manifest_sha256": "9ea3731932728221fc7daa925bd9600149009312c3691157390b603f3bc81efc",
+      "package_member_count": 91,
+      "rules": 32,
+      "source": "U_F5_NGINX_V1R1_STIG_SCAP_1-4_Benchmark-enhancedV2-signed.zip",
+      "source_sha256": "20118b7c0c66100facae1ad666658f767d7eeb6097cd67eae5a4ae8525ee64a5"
+    },
+    {
+      "archive_bytes": 130294,
+      "archive_sha256": "3b02e25dcb6bab240858894a14872fb2863966fda59d9b880f344707ff95638c",
+      "authoring_bytes": 541815,
+      "authoring_json_count": 76,
+      "authoring_tree_sha256": "c605f595afb3001857c3794a2b1b34ccc393049a146daa477d92cd63a9a4c368",
+      "authoring_yaml_count": 76,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-45f0d8421bae",
+      "benchmark_version": {
+        "value": "001.003.009"
+      },
+      "package_digest": "70bc61b03c3d592f73c7fd3aad2ed5e3d6bd55781c2fc45f6e341ca095f69109",
+      "package_manifest_sha256": "70bc61b03c3d592f73c7fd3aad2ed5e3d6bd55781c2fc45f6e341ca095f69109",
+      "package_member_count": 79,
+      "rules": 35,
+      "source": "U_MS_SQL_Server_2022_Instance_V1R3_STIG_SCAP_1-4_Benchmark-enhancedV9-signed.zip",
+      "source_sha256": "f806d9bc6b64e19c8587605918a1be413249259d1f99cfee5b512f0031e6bd64"
+    },
+    {
+      "archive_bytes": 52789,
+      "archive_sha256": "5108562173a06886722ec44c6c99b769c1ec26aa05da012a5d12f919f9944868",
+      "authoring_bytes": 156612,
+      "authoring_json_count": 39,
+      "authoring_tree_sha256": "d4449b3e204ca735b7b01f1c85d5e47483e7881e8d4f3fcfe6409170cc1c42e3",
+      "authoring_yaml_count": 39,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-662682fd3ec1",
+      "benchmark_version": {
+        "value": "002.004.013"
+      },
+      "package_digest": "8e59d1f9d18e13f6ffb14ce20498a6c3f7607f9a6e7abe0b223af1b8887d2092",
+      "package_manifest_sha256": "8e59d1f9d18e13f6ffb14ce20498a6c3f7607f9a6e7abe0b223af1b8887d2092",
+      "package_member_count": 42,
+      "rules": 12,
+      "source": "U_MS_OneDrive_V2R4_STIG_SCAP_1-4_Benchmark-enhancedV13-signed.zip",
+      "source_sha256": "0a2b53a9476da9e8f783383c60dadccdcbfffa902c18e81974916438c1d3cb1a"
+    },
+    {
+      "archive_bytes": 151779,
+      "archive_sha256": "36c8cc84b1a7630b87313c5e42c516e1b77812db6bbf88726e3411ff233d642b",
+      "authoring_bytes": 615562,
+      "authoring_json_count": 105,
+      "authoring_tree_sha256": "bab00ac0a01ddc851825e63e2a658d80f87438c825377bc2130f79aab980ab8d",
+      "authoring_yaml_count": 105,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-819069efd1f0",
+      "benchmark_version": {
+        "value": "002.007.014"
+      },
+      "package_digest": "78ff9135f0aa09a606beba63d87a472aff5dbf8edda475b96da189356ebe2fa0",
+      "package_manifest_sha256": "78ff9135f0aa09a606beba63d87a472aff5dbf8edda475b96da189356ebe2fa0",
+      "package_member_count": 108,
+      "rules": 42,
+      "source": "U_MS_IIS_8-5_Server_V2R7_STIG_SCAP_1-4_Benchmark-enhancedV14-signed.zip",
+      "source_sha256": "3f12b94285bc9ffb9620614212c51f47fb844e630936fccf505120a9d1a12d90"
+    },
+    {
+      "archive_bytes": 119463,
+      "archive_sha256": "847fd8fe43b561f952bcbaf1770b995adb1e868d92d1988c7a3c9e571741a89f",
+      "authoring_bytes": 502769,
+      "authoring_json_count": 71,
+      "authoring_tree_sha256": "0e4fa3de721005239fa48f9bc31fa69aef603c14f0c548be09cbd233c04756e2",
+      "authoring_yaml_count": 71,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-8b0f52302bfa",
+      "benchmark_version": {
+        "value": "003.006.015"
+      },
+      "package_digest": "f605375f8b780420e574fa23c5a92e89712dc9c8b44b2e33d54dca4020cf37c8",
+      "package_manifest_sha256": "f605375f8b780420e574fa23c5a92e89712dc9c8b44b2e33d54dca4020cf37c8",
+      "package_member_count": 74,
+      "rules": 32,
+      "source": "U_MS_SQL_Server_2016_Instance_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV15-signed.zip",
+      "source_sha256": "2544d8f5c56e1df65f5897cae6a0cd6448005c9bb612148d3547b97ba7de4352"
+    },
+    {
+      "archive_bytes": 29047,
+      "archive_sha256": "4bca4ecb61c03eabee86b7c8fcefd6ed763cce9af2fbefa1e745074f9bc1d70e",
+      "authoring_bytes": 102158,
+      "authoring_json_count": 16,
+      "authoring_tree_sha256": "9fe9b724053824df768afe641b4e6cec1f27b017bf9bf8e4f8f7f5af70106cd0",
+      "authoring_yaml_count": 16,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-90df245d7929",
+      "benchmark_version": {
+        "value": "001.002.009"
+      },
+      "package_digest": "990453ad12b2d8b8e4f0265fd7bbff5a0416c7341340af3d07ccc1a0c081b905",
+      "package_manifest_sha256": "990453ad12b2d8b8e4f0265fd7bbff5a0416c7341340af3d07ccc1a0c081b905",
+      "package_member_count": 19,
+      "rules": 7,
+      "source": "U_MS_SQL_Server_2022_Database_V1R2_STIG_SCAP_1-4_Benchmark-enhancedV9-signed.zip",
+      "source_sha256": "005b6f3b0a965b188b2fe4eb3852c7489264f19aa60a2297e29c67bcf524e95c"
+    },
+    {
+      "archive_bytes": 187896,
+      "archive_sha256": "c85aaf0574fd9441c2b2d9fa19e4566094f3b710cfb21af6a488235c3a28d56f",
+      "authoring_bytes": 926624,
+      "authoring_json_count": 115,
+      "authoring_tree_sha256": "41a9652818769954240d39e51578cf782a13b21a34f85a40193d88bf188fdde4",
+      "authoring_yaml_count": 115,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-99540b8ed8a3",
+      "benchmark_version": {
+        "value": "001.001.003"
+      },
+      "package_digest": "1c34931b79713ef2b90435365280caf2c605a9df2b3a719c9159f38e706b90ba",
+      "package_manifest_sha256": "1c34931b79713ef2b90435365280caf2c605a9df2b3a719c9159f38e706b90ba",
+      "package_member_count": 118,
+      "rules": 45,
+      "source": "U_Apache_Server_2-4_UNIX_Server_V3R2_STIG_SCAP_1-4_Benchmark-enhancedV3-signed.zip",
+      "source_sha256": "4ed13d01f4805cf2ae25350dc7256d7d343eaa4a5cc34427a91b0505b9f03592"
+    },
+    {
+      "archive_bytes": 340419,
+      "archive_sha256": "e468df8855b762fb7fc7bd6f24371785214e8ec875f010d39a89fe0260b915f0",
+      "authoring_bytes": 1489998,
+      "authoring_json_count": 205,
+      "authoring_tree_sha256": "3e925a3e67835ae6350fe5896a02b2a76aea4ab8fbf8230af56adca127388efa",
+      "authoring_yaml_count": 205,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-9ff19241aa2f",
+      "benchmark_version": {
+        "value": "003.003.009"
+      },
+      "package_digest": "a1dee50a7d8616647f6b3492d4a25c0162f014689d2429788c19a54838dd369c",
+      "package_manifest_sha256": "a1dee50a7d8616647f6b3492d4a25c0162f014689d2429788c19a54838dd369c",
+      "package_member_count": 208,
+      "rules": 80,
+      "source": "U_MS_Windows_Server_DNS_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV9-signed.zip",
+      "source_sha256": "5583a44a7b29480343b340b6b62071886383fe1e7787cc356d72169fe7b3f4fd"
+    },
+    {
+      "archive_bytes": 191499,
+      "archive_sha256": "137c8fe4275ee098e0421b34bc5cbec9e7f3a3e6d2e2e340d950a1480558704a",
+      "authoring_bytes": 896223,
+      "authoring_json_count": 124,
+      "authoring_tree_sha256": "59166c262db0e627ed1544790d152b7ebc9e004592b3bd1372e17d34a132bce1",
+      "authoring_yaml_count": 124,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-aa5ba4f811c2",
+      "benchmark_version": {
+        "value": "001.001.003"
+      },
+      "package_digest": "df18970d36cefa3bb3bba4c7360c254e8b06d20766f51ea667f6d6bc21b79b18",
+      "package_manifest_sha256": "df18970d36cefa3bb3bba4c7360c254e8b06d20766f51ea667f6d6bc21b79b18",
+      "package_member_count": 127,
+      "rules": 49,
+      "source": "U_Apache_Server_2-4_Windows_Server_V3R3_STIG_SCAP_1-4_Benchmark-enhancedV3-signed.zip",
+      "source_sha256": "aa9b7bdfc4e1963447b19733898386e4db277f36e779d0ab6f97102990af1ebb"
+    },
+    {
+      "archive_bytes": 152334,
+      "archive_sha256": "b6ef225387e343b31ca992f62fe9172e987d3e1df58ae5c49ab6a2e26fa430a1",
+      "authoring_bytes": 585234,
+      "authoring_json_count": 109,
+      "authoring_tree_sha256": "66c0317c478b3bf5de302461ed64b6112341f93ca089534282d428605d228073",
+      "authoring_yaml_count": 109,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-b827ebb8feef",
+      "benchmark_version": {
+        "value": "003.006.019"
+      },
+      "package_digest": "41d18667429f7427ed1340a0a9861f0e66d949b060aacba22dc7c2085f228c15",
+      "package_manifest_sha256": "41d18667429f7427ed1340a0a9861f0e66d949b060aacba22dc7c2085f228c15",
+      "package_member_count": 112,
+      "rules": 38,
+      "source": "U_MS_IIS_10-0_Server_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV19-signed.zip",
+      "source_sha256": "88b59ad74bc6cb3dd2a5d2e0537bc84fd7663b5cb50d975f19ace9c674a37c76"
+    },
+    {
+      "archive_bytes": 28713,
+      "archive_sha256": "4e0125b674d96c6157105097e1771b247f6b5a1083334a4ccc422cf6d658ef72",
+      "authoring_bytes": 101386,
+      "authoring_json_count": 16,
+      "authoring_tree_sha256": "55ec167b6190efa12e0da19b847a98aa4f5d65ace88a0ef180fd4cd729c8ac16",
+      "authoring_yaml_count": 16,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-c85f64ceee31",
+      "benchmark_version": {
+        "value": "003.004.014"
+      },
+      "package_digest": "d075f8420c5837dac47d7d3e33f028566b98c50afcb073c2f7960d4d132f7b7d",
+      "package_manifest_sha256": "d075f8420c5837dac47d7d3e33f028566b98c50afcb073c2f7960d4d132f7b7d",
+      "package_member_count": 19,
+      "rules": 7,
+      "source": "U_MS_SQL_Server_2016_Database_V3R4_STIG_SCAP_1-4_Benchmark-enhancedV14-signed.zip",
+      "source_sha256": "20b7641ca593c23ba491532409d6e1731aa395d8100f27beebbdf1e6da5f5af1"
+    },
+    {
+      "archive_bytes": 168020,
+      "archive_sha256": "8d1f857685661e405c8c3af57a5a43907263fd7c4466b0f70341d7229a881b23",
+      "authoring_bytes": 624082,
+      "authoring_json_count": 115,
+      "authoring_tree_sha256": "751c57c5ad063dc44f4451a76bf210abd83065ded63dabc89e766b64004f2341",
+      "authoring_yaml_count": 115,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-cbebb3bb15db",
+      "benchmark_version": {
+        "value": "002.009.014"
+      },
+      "package_digest": "4e4c2ae4f3c1f839e240a72fff02419daa67ba9a4d23ffc59978bfb933fdceac",
+      "package_manifest_sha256": "4e4c2ae4f3c1f839e240a72fff02419daa67ba9a4d23ffc59978bfb933fdceac",
+      "package_member_count": 118,
+      "rules": 47,
+      "source": "U_MS_IIS_8-5_Site_V2R9_STIG_SCAP_1-4_Benchmark-enhancedV14-signed.zip",
+      "source_sha256": "5bcf7d2a9a2cc2972330e857925a5bfe03585a54bac19b42ef8e4ba3359b2382"
+    },
+    {
+      "archive_bytes": 255856,
+      "archive_sha256": "7b4d332f8adc8b1cd7cf250beae82df845fd21a6b727a05e0bfbd96c793410b6",
+      "authoring_bytes": 853523,
+      "authoring_json_count": 188,
+      "authoring_tree_sha256": "3a581e6b664823d580b91ff9e76bd8d165e49bbd1b2b5820364854a4d8a2cf4d",
+      "authoring_yaml_count": 188,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-cd1c5e308877",
+      "benchmark_version": {
+        "value": "002.002.001.002"
+      },
+      "package_digest": "2da02d25910ddb8bce82ed3bb17120775d5d2556efb2522924bf39dd44eff47a",
+      "package_manifest_sha256": "2da02d25910ddb8bce82ed3bb17120775d5d2556efb2522924bf39dd44eff47a",
+      "package_member_count": 191,
+      "rules": 66,
+      "source": "U_MS_Exchange_2019_Edge_Server_V2R2_STIG_SCAP_1-4_Benchmark-enhancedV2-signed.zip",
+      "source_sha256": "c4ae16de42f370cba36538fbdd969ca440e02b83caa61e01cf7c2fde17bedd24"
+    },
+    {
+      "archive_bytes": 133904,
+      "archive_sha256": "0affef5bc0cea78f70edef27e7f34b82e6de5205ca3fcf9d8a5223976b1406d9",
+      "authoring_bytes": 492219,
+      "authoring_json_count": 94,
+      "authoring_tree_sha256": "84ccf58dd78ae77303e67ed43c0c20d8a9849bac033a21cbf7dfa9bdec537f76",
+      "authoring_yaml_count": 94,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-cfa4d95ef36a",
+      "benchmark_version": {
+        "value": "003.006.003"
+      },
+      "package_digest": "564b78d0903ff139fd1e867a81ce24f074c7809d5629b6ca45886e714ec358f1",
+      "package_manifest_sha256": "564b78d0903ff139fd1e867a81ce24f074c7809d5629b6ca45886e714ec358f1",
+      "package_member_count": 97,
+      "rules": 36,
+      "source": "U_Active_Directory_Domain_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV3-signed.zip",
+      "source_sha256": "206552f5720dfb8ce56197200cf756c824f3ff41df220ea7d545c530269cc2c7"
+    },
+    {
+      "archive_bytes": 140158,
+      "archive_sha256": "e9526f99f70cc86250bb232d1e79b1708e35c1e02f43d84ee15d5610ded95f7c",
+      "authoring_bytes": 556985,
+      "authoring_json_count": 99,
+      "authoring_tree_sha256": "e2eef264acf2abf61b01c73aba00432f3f48bd7f64dc83464d5896eb9e306aeb",
+      "authoring_yaml_count": 99,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-d2093a1a022d",
+      "benchmark_version": {
+        "value": "003.006.007"
+      },
+      "package_digest": "814fe76db8c04957b18a41a3a6278486a0c6cb0226a0c6d4d468ddf5397a6fe7",
+      "package_manifest_sha256": "814fe76db8c04957b18a41a3a6278486a0c6cb0226a0c6d4d468ddf5397a6fe7",
+      "package_member_count": 102,
+      "rules": 34,
+      "source": "U_Cisco_IOS_Switch_NDM_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV7-signed.zip",
+      "source_sha256": "e0b90d42196a57309818221cab261b49897391b907b9a85767bd9bb2df0dcd68"
+    },
+    {
+      "archive_bytes": 139533,
+      "archive_sha256": "da83718c96c170d35239b664d03f96c487d4f3e30d94e2c8fa2a4d956cd9e432",
+      "authoring_bytes": 552033,
+      "authoring_json_count": 99,
+      "authoring_tree_sha256": "a621dd1dfcb75131cd8e5a404fa86c8aa3c6d54c929a464f21a1771fb52a8a5c",
+      "authoring_yaml_count": 99,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-f3468918eb09",
+      "benchmark_version": {
+        "value": "003.006.007"
+      },
+      "package_digest": "31ab039c38b4a53fcdb719a761cf11848534f936329c589e34ed983060dcd8e5",
+      "package_manifest_sha256": "31ab039c38b4a53fcdb719a761cf11848534f936329c589e34ed983060dcd8e5",
+      "package_member_count": 102,
+      "rules": 34,
+      "source": "U_Cisco_IOS_Router_NDM_V3R6_STIG_SCAP_1-4_Benchmark-enhancedV7-signed.zip",
+      "source_sha256": "2bcaa260962c27a09a88506cdb4a38c48f2873355a921da6265e315206655ce6"
+    },
+    {
+      "archive_bytes": 252169,
+      "archive_sha256": "a7a818ab509d2d47aacae6d9c5463557d0fe59a8c158a1c417fafd7d36fe1e74",
+      "authoring_bytes": 845543,
+      "authoring_json_count": 184,
+      "authoring_tree_sha256": "2d1f86243c1e02ff71fdd528d542b761c25dd21d26e19aed14ca502da9cd9b7a",
+      "authoring_yaml_count": 184,
+      "benchmark_id": "benchmark-xccdf-navy-navwar-niwcatlantic-scc-benchm-ffcd1642d949",
+      "benchmark_version": {
+        "value": "002.003.001.002"
+      },
+      "package_digest": "b32f12fc1f7cac82e2d4141219f815bf5129aafcc56c6260efe7af8423c97caa",
+      "package_manifest_sha256": "b32f12fc1f7cac82e2d4141219f815bf5129aafcc56c6260efe7af8423c97caa",
+      "package_member_count": 187,
+      "rules": 65,
+      "source": "U_MS_Exchange_2019_Mailbox_Server_V2R3_STIG_SCAP_1-4_Benchmark-enhancedV2-signed.zip",
+      "source_sha256": "fb90cfcd34209dd302d5df9c03a1a3457531792adf9ca229a1eaf4b6a1ed2f8c"
+    }
+  ],
+  "ri_commit": "09b0ee576a796f5e857943dce2936d1381e1e21d",
+  "schema_aggregate_sha256": "dc650646a24e727e68de242027cca3058683accc531f07bf6ace217609755b24",
+  "schema_family_sha256": "56d6e0ace6032a505bdcf61f9140436a1f480d696f7441237c2864ada4ade7d6",
+  "schema_version": "0.4.1",
+  "signer_certificate": "scap-ng-dev.crt",
+  "source_archive_count": 65,
+  "source_commit": "543f06048a7a6b418649f45d8d3e9b6dc1d551b1",
+  "source_directory": "Current",
+  "source_repository": "niwc-atlantic/scap-content-library",
+  "trust": "development-signed; local trust root required"
+}

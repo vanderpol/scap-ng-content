@@ -1,0 +1,13 @@
+{
+  "converter_commit": "6661194a9bbca7b4227f452777d8da302f800165",
+  "manifest_sha256": "29b7b8210de57140a30b8143261610b17643ae3c6b8179278d04bb1f891e8b67",
+  "packages": 65,
+  "qualification_limits": [
+    "No SCC equivalence or native Windows execution claim",
+    "Development signer is not a production trust anchor",
+    "Source conversion is authoring/package qualification, not scanner qualification"
+  ],
+  "rules": 8545,
+  "source_commit": "543f06048a7a6b418649f45d8d3e9b6dc1d551b1",
+  "status": "development_signed_full65_converter_main"
+}
